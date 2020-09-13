@@ -21,7 +21,10 @@ In today’s COVID world, knowledge of interaction of our hands with surrounding
 
 1. Gesture Recognition 
 2. compatibility with multiple version of apple watch
-3. 
+3. tracking while app is running in the background?
+4. hand washing reminders?
+5. track how many objects are touched between hand washes?
+6.
 
 
 
