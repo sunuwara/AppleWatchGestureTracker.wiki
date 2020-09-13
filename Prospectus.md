@@ -24,7 +24,8 @@ In today’s COVID world, knowledge of interaction of our hands with surrounding
 3. tracking while app is running in the background?
 4. hand washing reminders?
 5. track how many objects are touched between hand washes?
-6.
+6. reminder to wear mask when in public places?
+7. 
 
 
 
