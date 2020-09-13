@@ -35,7 +35,11 @@ In today’s COVID world, knowledge of interaction of our hands with surrounding
 
 1.01. Accept full responsibility for their own work.
 
+1.06. Be fair and avoid deception in all statements, particularly public ones, concerning software or related documents, methods and tools.
+
 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+
+3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 
