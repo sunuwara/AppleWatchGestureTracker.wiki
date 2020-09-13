@@ -6,6 +6,8 @@
 
 **Mitchell Piazza:**
 
+Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. 
+
 **Jessica Ricksgers:** 
 
 Jessica is a Fourth year Computer Science student. Her passion is creating mobile applications and focusing on usability and design aspects. She has experience coding with Swift, C, Java, and Python. Currently she is still pursuing an internship in the field of mobile applications. 
@@ -25,7 +27,7 @@ In today’s COVID world, knowledge of interaction of our hands with surrounding
 4. hand washing reminders?
 5. track how many objects are touched between hand washes?
 6. reminder to wear mask when in public places?
-7. 
+7. track how often the user touches their face
 
 
 
