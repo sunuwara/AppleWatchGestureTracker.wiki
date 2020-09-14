@@ -2,7 +2,7 @@
 ### Summary of Technical Strengths
 **Aron Sunuwar:**
 
-Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. After graduation he plans on pursuing a career in software development focusing on machine learning, back-end development or cloud computing. Through his coursework, Aron has experience programming in C/C++, Java, Python, SQL, and JavaScript. For his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire using ReactJS, Bootstrap and Material UI. Through his internship experience he has also found a new passion for the field of web and mobile development.
+Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. After graduation he plans on pursuing a career in software development focusing on machine learning, back-end development or cloud computing. Through his coursework, Aron has experience programming in C/C++, Java, Python, SQL, and JavaScript. For his internship experience Aron was able to work on creating a web application for COVID-19 Screening questionnaire using ReactJS, Bootstrap and Material UI. Through his internship experience he has also found a new passion for the field of web and mobile development.
 
 **Karan Tamang:**
 
