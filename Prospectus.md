@@ -27,11 +27,11 @@ Karan has no prior background in developing watchOS applications, but he has lit
 
 **Mitchell Piazza:**
 
-Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. He also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
+Mitchell anticipates to grow in knowledge of Xcode, swift, and how to deploy apps on apple watch. He also thinks if the project gets to the point where a database is used for machine learning, these would be big areas of growth as well.
 
 **Jessica Ricksgers:** 
 
-
+Jessica has experience building swift applications in Xcode, but does not own apple products herself, she she expects to gain experience in the capabilities of WatchOS such and gesture recognition. 
 
 # Project Description
 
