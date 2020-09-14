@@ -6,6 +6,8 @@ Aron is a Computer Science major and Mathematics minor on his fifth year and fin
 
 **Karan Tamang:**
 
+Karan is a Computer Science student. He is a senior and this is his final semester at Grand Valley State University. He has programming experience in Java, Swift, Python, C#, JavaScript, and C. Also, worked on different projects and built games and applications. He had an internship this summer, 2020 at Meijer as a developer. He has a passion for web and mobile applications.
+
 **Mitchell Piazza:**
 
 Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. 
@@ -21,7 +23,7 @@ Aron has no prior experience with the Swift programming language and creating an
 
 **Karan Tamang:**
 
-
+Karan has no prior background in developing watchOS applications, but he has little experience in IOS. He anticipates to grow in learning to develop the watchOS app and deploying it in the app store. He hopes to learn more and plans to develop other ios and watchOS applications in the future. 
 
 **Mitchell Piazza:**
 Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. He also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
