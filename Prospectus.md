@@ -29,7 +29,6 @@ Karan has no prior background in developing watchOS applications, but he has lit
 
 Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. He also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
 
-
 **Jessica Ricksgers:** 
 
 
@@ -38,22 +37,26 @@ Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy a
 
 **Background**
 
-In today’s COVID world, knowledge of interaction of our hands with surrounding objects (face, doorlocks etc) have become key elements of maintaining good health and hygiene. Smart watches (e.g. Apple Watch) have matured in gesture recognition to where they might be a useful sensor of specific actions (e.g. how many times we touched our face) that relate to personal hygiene. The goal of this project would be to explore the gesture recognition capabilities of the Apple Watch platform and investigate its efficacy in performing one or more useful personal health measurements (e.g. hand to face counter, or head scratching counter while sleeping).
+In today’s world of COVID-19, knowledge of interaction of our hands with surrounding objects (face, doorlocks etc) have become key elements of maintaining good health and hygiene. Smart watches (e.g. Apple Watch) have matured in gesture recognition to where they might be a useful sensor of specific actions (e.g. how many times we touched our face) that relate to personal hygiene. The goal of this project would be to explore the gesture recognition capabilities of the Apple Watch platform and investigate its efficacy in performing one or more useful personal health measurements (e.g. hand to face counter, or head scratching counter while sleeping).
 
 **Description of Intended Features/Backlog**
 
 1. Gesture Recognition
 2. Track how often the user touches their face
 3. Track how many objects are touched between hand washes
-4. Track 
-5. Compatibility with multiple version of Apple Watch
-6. Tracking while app is running in the background?
-7. hand washing reminders?
-8. reminder to wear mask when in public places?
+4. Reminders to wash hands
+5. Reminder to wear mask when in public places
+6. Compatibility with multiple version of Apple Watch
+7. Tracking while app is running in the background
+8. Collect data in a database
 
 **Anticipated Platform/Tooling**
 
-Our plan as a group is to use Xcode for the majority of this project. a lot of the deployment and libraries needed are imported directly into Xcode and swift themselves. We will need to use some sort of library for getting the gyroscope data from the apple watch and we will have to parse that ourselves.
+* Xcode and Apples Swift programming language will be used for the development of this project
+* At this time the exact libraries used is undecided but many libraries needed are imported directly into Xcode and Swift themselves
+* Apple WatchKit framework will be essential to create watchOS apps
+* Some library will be used to get gyroscope data from the Apple watch and we will have to parse that ourselves\
+* MongoDb will potentially be used as the database to store our user data
 
 # Ethical Principles
 
