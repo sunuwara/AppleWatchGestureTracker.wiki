@@ -2,7 +2,7 @@
 ### Technical Strengths
 **Aron Sunuwar:**
 
-Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. He has experience in C programming, Java, C++, Python and JavaScript. The past summer for his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire. Aron has an interest in machine learning and data engineering and through his internship experience he has also found a passion for the field of web and mobile application.
+Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. He has experience in C programming, Java, C++, Python and JavaScript. For his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire. Aron has an interest in machine learning and data engineering and through his internship experience he has also found a passion for the field of web and mobile application.
 
 **Karan Tamang:**
 
@@ -17,7 +17,7 @@ Jessica is a Fourth year Computer Science student. Her passion is creating mobil
 ### Anticipation of Growth Areas
 **Aron Sunuwar:**
 
-
+Aron has no prior experience with the Swift programming language and creating an any Apple applications, so he intends on learning about Apple application development and adding that to his toolkit. He also has very limited experience with user experience and user interface design, so he hopes to learn to create more user friendly application. If the project progresses well then implementing a database as well as machine learning algorithms to the system will be a fun challenge. 
 
 **Karan Tamang:**
 
