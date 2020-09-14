@@ -6,7 +6,7 @@
 
 **Mitchell Piazza:**
 
-Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. 
+Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. I anticipate to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. I also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
 
 **Jessica Ricksgers:** 
 
@@ -29,7 +29,9 @@ In today’s COVID world, knowledge of interaction of our hands with surrounding
 6. reminder to wear mask when in public places?
 7. track how often the user touches their face
 
+**Anticipated Platform**
 
+Our plan as a group is to use Xcode for the majority of this project. a lot of the deployment and libraries needed are imported directly into Xcode and swift themselves. We will need to use some sort of library for getting the gyroscope data from the apple watch and we will have to parse that ourselves.
 
 # Ethical Principles
 
