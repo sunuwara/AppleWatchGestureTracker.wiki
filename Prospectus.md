@@ -1,8 +1,8 @@
 # Team Description
-### Technical Strengths
+### Summary of Technical Strengths
 **Aron Sunuwar:**
 
-Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. He has experience in C programming, Java, C++, Python and JavaScript. For his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire. Aron has an interest in machine learning and data engineering and through his internship experience he has also found a passion for the field of web and mobile application.
+Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. After graduation he plans on pursuing a career in software development focusing on machine learning, back-end development or cloud computing. Through his coursework, Aron has experience programming in C/C++, Java, Python, SQL, and JavaScript. For his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire using ReactJS, Bootstrap and Material UI. Through his internship experience he has also found a new passion for the field of web and mobile development.
 
 **Karan Tamang:**
 
@@ -19,13 +19,14 @@ Jessica is a Fourth year Computer Science student. Her passion is creating mobil
 ### Anticipation of Growth Areas
 **Aron Sunuwar:**
 
-Aron has no prior experience with the Swift programming language and creating an any Apple applications, so he intends on learning about Apple application development and adding that to his toolkit. He also has very limited experience with user experience and user interface design, so he hopes to learn to create more user friendly application. If the project progresses well then implementing a database as well as machine learning algorithms to the system will be a fun challenge. 
+Aron has no prior experience with the Swift programming language and creating any Apple applications, so he intends on learning about Apple application development and adding that to his toolkit. He also has very limited experience with UI/UX design, so he hopes to learn to create more user friendly application. If the project progresses well then implementing a database as well as some simple machine learning algorithms to the system will be a fun challenge. 
 
 **Karan Tamang:**
 
 Karan has no prior background in developing watchOS applications, but he has little experience in IOS. He anticipates to grow in learning to develop the watchOS app and deploying it in the app store. He hopes to learn more and plans to develop other ios and watchOS applications in the future. 
 
 **Mitchell Piazza:**
+
 Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. He also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
 
 
@@ -39,17 +40,18 @@ Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy a
 
 In today’s COVID world, knowledge of interaction of our hands with surrounding objects (face, doorlocks etc) have become key elements of maintaining good health and hygiene. Smart watches (e.g. Apple Watch) have matured in gesture recognition to where they might be a useful sensor of specific actions (e.g. how many times we touched our face) that relate to personal hygiene. The goal of this project would be to explore the gesture recognition capabilities of the Apple Watch platform and investigate its efficacy in performing one or more useful personal health measurements (e.g. hand to face counter, or head scratching counter while sleeping).
 
-**Intended Features**
+**Description of Intended Features/Backlog**
 
-1. Gesture Recognition 
-2. compatibility with multiple version of apple watch
-3. tracking while app is running in the background?
-4. hand washing reminders?
-5. track how many objects are touched between hand washes?
-6. reminder to wear mask when in public places?
-7. track how often the user touches their face
+1. Gesture Recognition
+2. Track how often the user touches their face
+3. Track how many objects are touched between hand washes
+4. Track 
+5. Compatibility with multiple version of Apple Watch
+6. Tracking while app is running in the background?
+7. hand washing reminders?
+8. reminder to wear mask when in public places?
 
-**Anticipated Platform**
+**Anticipated Platform/Tooling**
 
 Our plan as a group is to use Xcode for the majority of this project. a lot of the deployment and libraries needed are imported directly into Xcode and swift themselves. We will need to use some sort of library for getting the gyroscope data from the apple watch and we will have to parse that ourselves.
 
