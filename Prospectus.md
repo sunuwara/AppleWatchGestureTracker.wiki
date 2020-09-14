@@ -8,7 +8,7 @@ Aron is a Computer Science major and Mathematics minor on his fifth year and fin
 
 **Mitchell Piazza:**
 
-Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. I anticipate to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. I also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
+Mitchell is a Computer Science student going on his fourth and final year at Grand Valley. He also has a minor in information security systems and has worked at a digital forensics/cyber security company for the past four summers. Mitchell has experience in Swift, Python, Java, C++ and C#. He has made a couple apps in the past for IOS but understands the Swift programming language and how to use Xcode. 
 
 **Jessica Ricksgers:** 
 
@@ -24,7 +24,7 @@ Aron has no prior experience with the Swift programming language and creating an
 
 
 **Mitchell Piazza:**
-
+Mitchell anticipates to grow in my knowledge of Xcode, swift and how to deploy apps on apple watch. He also think if the project gets to the point where we use a database to and machine learning, those would be big areas of growth as well.
 
 
 **Jessica Ricksgers:** 
