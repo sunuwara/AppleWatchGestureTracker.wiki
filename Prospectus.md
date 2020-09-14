@@ -71,4 +71,7 @@ Our plan as a group is to use Xcode for the majority of this project. a lot of t
 
 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
-3.12. Work to develop software and related documents that respect the privacy of those who will be affected by that software.
+7.03. Credit fully the work of others and refrain from taking undue credit.
+
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
