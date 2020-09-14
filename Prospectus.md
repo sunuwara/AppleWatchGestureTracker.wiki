@@ -46,7 +46,7 @@ In today’s world of COVID-19, knowledge of interaction of our hands with surro
 3. Track how many objects are touched between hand washes
 4. Reminders to wash hands
 5. Reminder to wear mask when in public places
-6. Compatibility with multiple version of Apple Watch
+6. Compatibility with multiple versions of Apple Watch
 7. Tracking while app is running in the background
 8. Collect data in a database
 
