@@ -2,6 +2,8 @@
 ### Technical Strengths
 **Aron Sunuwar:**
 
+Aron is a Computer Science major and Mathematics minor on his fifth year and final semester at Grand Valley State University. He has experience in C programming, Java, C++, Python and JavaScript. The past summer for his internship experience Aron was able to work on creating a web application for Covid 19 Screening questionnaire. Aron has an interest in machine learning and data engineering and through his internship experience he has also found a passion for the field of web and mobile application.
+
 **Karan Tamang:**
 
 **Mitchell Piazza:**
@@ -11,6 +13,22 @@ Mitchell is a Computer Science student going on his fourth and final year at Gra
 **Jessica Ricksgers:** 
 
 Jessica is a Fourth year Computer Science student. Her passion is creating mobile applications and focusing on usability and design aspects. She has experience coding with Swift, C, Java, and Python. Currently she is still pursuing an internship in the field of mobile applications. 
+
+### Anticipation of Growth Areas
+**Aron Sunuwar:**
+
+
+
+**Karan Tamang:**
+
+
+
+**Mitchell Piazza:**
+
+
+
+**Jessica Ricksgers:** 
+
 
 
 # Project Description
@@ -44,5 +62,3 @@ Our plan as a group is to use Xcode for the majority of this project. a lot of t
 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
-
-
