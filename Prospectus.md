@@ -65,4 +65,10 @@ Our plan as a group is to use Xcode for the majority of this project. a lot of t
 
 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
+3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
+
 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+
+3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+3.12. Work to develop software and related documents that respect the privacy of those who will be affected by that software.
