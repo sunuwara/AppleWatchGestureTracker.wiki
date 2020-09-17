@@ -60,6 +60,7 @@ As a group we decided on splitting up tasks based on our area of expertise, but 
 * Gather and present data to the user
 * Notifying user of bad actions taken
 #### Sprint 5
-
+* Obtain paid apple developer account
+* Get uploaded to app store under P&G's name
 #### Sprint 6
 * Presentation and project submission
