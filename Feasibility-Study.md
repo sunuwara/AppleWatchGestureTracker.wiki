@@ -30,7 +30,7 @@ We will be using MongoDB to store user data once we get to a point where we will
 ### Division of Labor
 * Describe the division of labor. Describe why the work is being assigned to that particular person(s). Do they have special knowledge in that area? Do they have a keen interest in that topic? 
 
-As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Aron is tasked with setting up the database. Mitchell is tasked with team management which entails communicating with the sponsor,  making sure the group is getting issues done on time, and overall project management.
+As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Aron is tasked with setting up the database. Mitchell is tasked with team management which entails communicating with the sponsor,  making sure the group is getting issues done on time, and overall project management. Karan will be testing the code at various stages of the project and making sure the code is ready to deploy at each sprint. Jessica will be tasked with making the UI and the notification system when we get to that point. 
 
 ### Work Policies
 * Briefly describe team's work policies:
