@@ -1,26 +1,36 @@
+### Overview
+TODO: explanation of project
+
 # Technical Content
 
-### **Languages Used**
-> The gesture tracking app will be written in Apple's Swift programming language.````
+### Languages
+The gesture tracking app will be written in Apple's Swift programming language.
 
-### **Frameworks/libraries/API's**
+### Frameworks, Libraries, APIs
 We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. 
-### **Code Repository Organization**
+
+### Code Repository Organization
 Aron - enter in
 
-### **Database Information - With Schema**
-
-We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
-
+### System Organization
 * What is the basic organization of the system? (Include figures showing product's software architecture)
 * What protocol(s) will be used between system components? Are they standard protocols? If not, you should document them.
+
+### Data Storage and Deployment
+We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
+
+### Non-trivial Requirement
 * Each non-trivial requirement, indicate at least one possible solution.
 * For non-trivial user interface, provide wireframes or storyboards.
 
+### Testing
+
 # Team Considerations
 
+### Division of Labor
 * Describe the division of labor. Describe why the work is being assigned to that particular person(s). Do they have special knowledge in that area? Do they have a keen interest in that topic? 
 
+### Work Policies
 * Briefly describe team's work policies:
     * How will source code repository be used?
     * How/when will integration happen?
@@ -28,6 +38,8 @@ We will be using MongoDB to store user data once we get to a point where we will
 
 # Sprint Planning
 
+### Deliverables / Milestones
+* Clearly define deliverables and sprint plan.
 #### Sprint 1
 
 ####   Sprint 2
@@ -39,4 +51,3 @@ We will be using MongoDB to store user data once we get to a point where we will
 #### Sprint 5
 
 #### Sprint 6
-
