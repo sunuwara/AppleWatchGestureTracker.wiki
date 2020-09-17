@@ -1,12 +1,12 @@
-## **Languages Used**
+### **Languages Used**
 > The gesture tracking app will be written in Apple's Swift programming language.````
 
-## **Frameworks/libraries/API's**
+### **Frameworks/libraries/API's**
 We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. 
-## **Code Repository Organization**
+### **Code Repository Organization**
 Aron - enter in
 
-## **Database Information - With Schema**
+### **Database Information - With Schema**
 
 We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
 
