@@ -1,3 +1,5 @@
+# Technical Content
+
 ### **Languages Used**
 > The gesture tracking app will be written in Apple's Swift programming language.````
 
@@ -14,9 +16,16 @@ We will be using MongoDB to store user data once we get to a point where we will
 * What protocol(s) will be used between system components? Are they standard protocols? If not, you should document them.
 * Each non-trivial requirement, indicate at least one possible solution.
 * For non-trivial user interface, provide wireframes or storyboards.
+
+# Team Considerations
+
 * Describe the division of labor. Describe why the work is being assigned to that particular person(s). Do they have special knowledge in that area? Do they have a keen interest in that topic? 
-* Clearly define deliverables and sprint plan.
+
 * Briefly describe team's work policies:
     * How will source code repository be used?
     * How/when will integration happen?
     * How will testing occur?
+
+# Sprint Planning
+
+* Clearly define deliverables and sprint plan.
