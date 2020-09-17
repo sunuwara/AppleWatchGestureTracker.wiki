@@ -1,11 +1,12 @@
-* What language(s) will be used?
-> The gesture tracking app will be written in Apple's Swift programming language.
+** Languages Used
+The gesture tracking app will be written in Apple's Swift programming language.
 
 * What frameworks/libraries/API's will be used?
 We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. 
 * How will the code repository be organized?
 Aron - enter in
-* Will a database be used to store information? If so, what database? (Sketch out a schema)
+** Database Information - With Schema
+
 We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
 
 * What is the basic organization of the system? (Include figures showing product's software architecture)
