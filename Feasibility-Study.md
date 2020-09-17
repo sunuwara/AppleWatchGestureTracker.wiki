@@ -7,10 +7,10 @@ TODO: explanation of project
 The gesture tracking app will be written in Apple's Swift programming language.
 
 ### Frameworks, Libraries, APIs
-We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. 
+We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. To get the motion data, we will be using the framework called CoreMotion which is built into swift.
 
 ### Code Repository Organization
-Aron - enter in
+TODO - Aron
 
 ### System Organization
 * What is the basic organization of the system? (Include figures showing product's software architecture)
