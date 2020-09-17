@@ -41,13 +41,21 @@ We will be using MongoDB to store user data once we get to a point where we will
 ### Deliverables / Milestones
 * Clearly define deliverables and sprint plan.
 #### Sprint 1
+* Create UI
+* Display basic motion data in real time on the UI 
 
 ####   Sprint 2
+* Recognize hand movement towards face 
+* 
 
 ####  Sprint 3
+* More advanced movement and sound recognition (coughing into hand)
+* Integrate database to store user data
+* 
 
 #### Sprint 4
-
+* Gather data and show the user 
 #### Sprint 5
 
 #### Sprint 6
+* Presentation and project submission
