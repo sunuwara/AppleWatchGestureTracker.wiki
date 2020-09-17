@@ -1,10 +1,11 @@
 ### Overview
-TODO: explanation of project
+TODO:
+[APPNAME] is a watchOS application that will allow users to track the daily interaction of their hands.
 
 # Technical Content
 
 ### Languages
-The gesture tracking app will be written in Apple's Swift programming language.
+[APPNAME] will be written in Apple's Swift programming language.
 
 ### Frameworks, Libraries, APIs
 We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. To get the motion data, we will be using the framework called CoreMotion which is built into swift.
@@ -57,6 +58,7 @@ We will be using MongoDB to store user data once we get to a point where we will
 #### Sprint 4
 * Gather and present data to the user
 * Notifying user of bad actions taken
+
 #### Sprint 5
 
 #### Sprint 6
