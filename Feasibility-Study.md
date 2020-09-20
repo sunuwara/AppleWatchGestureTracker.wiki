@@ -14,19 +14,20 @@ We will be using the WatchKit framework for most of the work done on the watch. 
 TODO: Aron
 
 ### System Organization
-when opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. our main goal is to accurately track different gestures.   
+when opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. our main goal is to accurately track different gestures.
 
 ### Data Storage and Deployment
 We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
 
 ### Non-trivial Requirement
-TODO:
-* Each non-trivial requirement, indicate at least one possible solution.
-* For non-trivial user interface, provide wireframes or storyboards.
+1. Ability to detect the motion of the user when they touch their face, head throughout the day and at night.
+    * One solution for this is to use the CoreMotion framework built into swift to get this data, track it and keep statistics on it. We will be taking motion data, sound que's such as scratching your head or biting your nails and trying to distinguish these actions so the user can start to see a painted picture on what they do on a daily basis. The app will allow the user to look at what they do throughout the day. In order to really make a difference, we decided that we didn't only want to detect these actions, but help the user improve. We plan on using a notification system to help remind the user to wash their hands or even to stop biting their nails if the watch detects it. 
+2. Displaying the data to the user
+    *  For this task, we will be using SwiftUI to make a nice looking, use friendly user interface built directly into the Watch app. Using Watchkit and SwiftUI, Jessica has decided to take the lead on this task and make the data easy to look at and see where the user may really need some improvement. SwiftUI is a newer framework to creating interfaces on Swift. Released in 2019, it is a cleaner alternative to the storyboard approach previously used by Apple.
 
 ### Testing
 TODO: Describe our testing plan, will be mentioned in code repo organization. 
-Karan will review and approve each push requests.
+Since we are using SCRUM, most of the testing comes at each sprint. Our plan is to assign Karan to be in charge of making sure the code in the master branch is bug free and ready for development before we present for our sprints. Karan will approve the push requests to master and run it on his local machine and his own watch to ensure it is ready for delivery every sprint.
 
 # Team Considerations
 
