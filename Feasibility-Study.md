@@ -1,6 +1,6 @@
 ### Overview
 
-FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects. The application will use different tools and frameworks to detect the movement, sound, and/or location to provide data that can be used to provide meaningful suggestions and data to users.
+FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects. The application will use different tools and frameworks to detect the movement, sound, and/or location to provide data that can be used to provide meaningful suggestions and data to users. Also, FaceGuard is just for a temporary name for our application. We will be naming with a different name because we found out there was already an app called faceguard. So, for now, we are just using that name until we find something awesome name.
 
 # Technical Content
 
