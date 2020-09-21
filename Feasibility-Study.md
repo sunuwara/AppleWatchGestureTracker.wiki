@@ -20,7 +20,7 @@ To create our user interface we will be using Apple's SwiftUI. SwiftUI is design
 To get the motion data, we will be using the framework called Core Motion which is built into Swift. Core Motion reports motion- and environment-related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We will use the Core Motion framework to get the motion data for our app.
 
 #### Core Location Framework
-TODO: we need to decide whether to implement this or not?
+`TODO: we need to decide whether to implement this or not?`
 We will be using the framework called Core Location to obtain the geographic location of the user. We will use this information to send reminders to wear masks in public.
 
 #### Sound Analysis Framework
