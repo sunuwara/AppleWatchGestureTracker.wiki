@@ -1,10 +1,11 @@
 ### Overview
 
-FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects.
+FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects. The application will use different tools and frameworks to detect the movement, sound, and/or location to provide data that can be used to provide meaningful suggestions and data to users.
 
 # Technical Content
 
 ### Languages
+
 The development of FaceGuard will be done on XCode and will be written in Apple's Swift programming language. We do not expect to use any other languages at this time.
 
 ### Frameworks, Libraries, APIs, SDKs
@@ -30,52 +31,47 @@ The MongoDB Realm iOS SDK enables client applications on the iOS, macOS, tvOS, a
 
 ### Code Repository Organization
 
-Following the Scrum project management, the code repository will be organized into a master branch, six sprint branches and a story/develop branch. Branching strategy for scrum below. Our folder structure will contain the main app, features, documentation, and test. In order to keep our code repository clean commits are made with meaningful messages and merge requests will be reviewed and approved by at least one team member in each branch.
-
-
+Following the SCRUM project management, the code repository will be organized into a master branch, six sprint branches and a story/develop branch. Branching strategy for scrum below. Our folder structure will contain the main app, features, documentation, and test. In order to keep our code repository clean commits are made with meaningful messages and merge requests will be reviewed and approved by at least one team member in each branch.
+![scrum_high_level_branching](https://www.stenusys.com/wp-content/uploads/2018/03/high-level-branching.jpg)
 
 #### Master
 The master branch will be the most stable version after each sprint. Before any code is merged into this branch, it will be reviewed and approved by Karan Tamang.
 
-#### Sprint #
+#### Sprint 1-6
 We will have a branch for each sprint we are currently on. Each sprint branch will contain the latest stable version for that sprint until the sprint is done. A new sprint branch will be created before starting that sprint. This branch will be merged into the Master branch at the end of the sprint and before any code is merged into this branch, it will be reviewed and approved by at least two team members.
 
 #### Develop
 This branch will contain the currently developing version in the sprint. All local branch split will be done from this branch. Before any code is merged into this branch, it will be reviewed and approved by at least one team member.
 
-
-#### Documentation
-
 ### System Organization
-When opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. Our main goal is to accurately track different gestures.
+`TODO: add more about the organization of the software. UI layout, data collection, notification timings, etc`
+When opened, Face Guard will show statistics of how often the user touches their face, washes hands, etc. Our main goal is to accurately track different gestures.
 
 ### Data Storage and Deployment
+`TODO: Aron add more information on handling and implementing the database and also our deployment plan`
 We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
 
 ### Non-trivial Requirement
-1. Ability to detect the motion of the user when they touch their face, head throughout the day and at night.
-    * One solution for this is to use the CoreMotion framework built into swift to get this data, track it and keep statistics on it. We will be taking motion data, sound que's such as scratching your head or biting your nails and trying to distinguish these actions so the user can start to see a painted picture on what they do on a daily basis. The app will allow the user to look at what they do throughout the day. In order to really make a difference, we decided that we didn't only want to detect these actions, but help the user improve. We plan on using a notification system to help remind the user to wash their hands or even to stop biting their nails if the watch detects it. 
+
+1. Ability to detect the motion of the user when they touch their face or head throughout the day and night.
+    * One solution for this is to use the Core Motion framework built into Swift to get this data, track it and keep statistics on it. We will be taking motion data, sound cues such as scratching your head or biting your nails and trying to distinguish these actions so the user can start to see a painted picture of what they do on a daily basis. This app will allow the user to look at these habits throughout the day. In order to really make a difference, we decided that we didn't only want to detect these actions, but help the user improve. We plan on using a notification system to help remind the user to wash their hands or even to stop biting their nails if the watch detects it. 
+
 2. Displaying the data to the user
-    *  For this task, we will be using SwiftUI to make a nice looking, use friendly user interface built directly into the Watch app. Using Watchkit and SwiftUI, Jessica has decided to take the lead on this task and make the data easy to look at and see where the user may really need some improvement. SwiftUI is a newer framework to creating interfaces on Swift. Released in 2019, it is a cleaner alternative to the storyboard approach previously used by Apple.
+    *  For this task, we will be using SwiftUI to make a nice looking, use friendly user interface built directly into the Watch app. Using WatchKit and SwiftUI, Jessica has decided to take the lead on this task and make the data easy to look at and see where the user may really need some improvement. SwiftUI is a newer framework to creating interfaces on Swift. Released in 2019, it is a cleaner alternative to the storyboard approach previously used by Apple.
 
 ### Testing
-TODO: Describe our testing plan, will be mentioned in code repo organization. 
-Since we are using SCRUM, most of the testing comes at each sprint. Our plan is to assign Karan to be in charge of making sure the code in the master branch is bug free and ready for development before we present for our sprints. Karan will approve the push requests to master and run it on his local machine and his own watch to ensure it is ready for delivery every sprint.
+
+Since we are using SCRUM, most of the testing comes at each sprint. Each member will conduct their own preliminary tests before merging to the develop branch and at least two members will review and approve before the code will get merged to the sprint branch. Karan will then be in charge of making sure the code in the master branch is bug free and ready for development before we present our sprints. He will approve the push requests to master and run it on his local machine and his own watch to ensure it is ready for delivery every sprint.
 
 # Team Considerations
 
 ### Division of Labor
-TODO:
-* Describe the division of labor. Describe why the work is being assigned to that particular person(s). Do they have special knowledge in that area? Do they have a keen interest in that topic? 
 
-As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Aron is tasked with setting up the database. Mitchell is tasked with team management which entails communicating with the sponsor,  making sure the group is getting issues done on time, and overall project management. Karan will be testing the code at various stages of the project and making sure the code is ready to deploy at each sprint. Jessica will be tasked with making the UI and the notification system when we get to that point. 
+As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Mitchell is tasked with team management which entails communicating with the sponsor, making sure the group is getting issues done on time, and overall project management. Aron is tasked with setting up the database and helping out in areas that need the most help. Karan will be focusing on testing the code at various stages of the project and making sure the code is ready to deploy at each sprint. Since Jessica has the most experience with Swift she is tasked with making the UI and the notification system when we get to that point. 
 
 ### Work Policies
-TODO:
-* Briefly describe team's work policies:
-    * How will source code repository be used?
-    * How/when will integration happen?
-    * How will testing occur?
+
+As a team our work policy is to create a reliable and useful app following all the Ethical principles. Our source code repository will be used to provide a working watchOS app that will track the movement of the users hand. Using the data we would like to provide meaningful feedback and reminders to ensure the user stays healthy. The testing for our app will first occur locally before merging to remote repository and also before each merge to the master branch. Karan will be in charge of approving and testing before merging to the master branch.
 
 # Sprint Planning
 
@@ -96,6 +92,7 @@ TODO:
 * More advanced movement and sound recognition (ex: coughing into hand)
 * Add wash hand reminder feature
 * Add timer for when user is washing hands
+* Distinguish nail biting
 * Distinguish touching face vs touching head
 * Integrate database to store user data
 
