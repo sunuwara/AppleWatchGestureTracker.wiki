@@ -66,7 +66,7 @@ Since we are using SCRUM, most of the testing comes at each sprint. Each member 
 
 ### Division of Labor
 
-As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Mitchell is tasked with team management which entails communicating with the sponsor, making sure the group is getting issues done on time, and overall project management. Aron is tasked with as lead programmer and setting up the database as well as helping out in areas that need the most help. Karan will be focusing on testing the code at various stages of the project and making sure the code is ready to deploy at each sprint. Since Jessica has the most experience with Swift she is tasked with making the UI and the notification system when we get to that point. 
+As a group we decided on splitting up tasks based on our area of expertise, but also collectively working on the coding as a whole. Mitchell is tasked with team management which entails communicating with the sponsor, making sure the group is getting issues done on time, and overall project management. Aron is tasked as lead programmer and setting up the database as well as helping out in areas that need the most help. Karan will be focusing on testing the code at various stages of the project and making sure the code is ready to deploy at each sprint. Since Jessica has the most experience with Swift she is tasked with making the UI and the notification system when we get to that point. 
 
 ### Work Policies
 
