@@ -1,6 +1,6 @@
 ### Overview
 
-FaceGuard is an Apple Watch application that will help users track how often they are touching their face. 
+FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects.
 
 # Technical Content
 
@@ -8,13 +8,13 @@ FaceGuard is an Apple Watch application that will help users track how often the
 The development of FaceGuard will be done on XCode and will be written in Apple's Swift programming language. We do not expect to use any other languages at this time.
 
 ### Frameworks, Libraries, APIs
-We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. To get the motion data, we will be using the framework called CoreMotion which is built into Swift.
+We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. To get the motion data, we will be using the framework called CoreMotion which is built into Swift. When we get to implement the database we will use MongoDB Realm iOS SDK.
 
 ### Code Repository Organization
 TODO: Aron
 
 ### System Organization
-when opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. our main goal is to accurately track different gestures.
+When opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. Our main goal is to accurately track different gestures.
 
 ### Data Storage and Deployment
 We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
@@ -50,6 +50,7 @@ TODO:
 TODO: add in more deliverables
 
 #### Sprint 1
+
 * Create basic UI
 * Display basic motion data in real time on the UI 
 
