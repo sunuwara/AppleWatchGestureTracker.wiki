@@ -71,7 +71,7 @@ As a group we decided on splitting up tasks based on our area of expertise, but 
 
 ### Work Policies
 
-As a team our work policy is to create a reliable and useful app following all the Ethical principles. Our source code repository will be used to provide a working watchOS app that will track the movement of the users hand. Using the data we would like to provide meaningful feedback and reminders to ensure the user stays healthy. The testing for our app will first occur locally before merging to remote repository and also before each merge to the master branch. Karan will be in charge of approving and testing before merging to the master branch.
+As a team our work policy is to create a reliable and useful app following all the Ethical principles. Our source code repository will be used to provide a working watchOS app that will track the movement of the users hand. Using the data we would like to provide meaningful feedback and reminders to ensure the user stays healthy. For each sprint our app features and tasks will be documented in ZenHub as an issue, each of us will pull the issue we will work on for that sprint. We will also be communicating throughout each week on Slack as well as Discord, holding a meeting to discuss our tasks for the week at the beginning of the week. The testing for our app will first occur locally before merging to remote repository and also before each merge to the master branch. Karan will be in charge of approving and testing before merging to the master branch.
 
 # Sprint Planning
 
