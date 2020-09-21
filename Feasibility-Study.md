@@ -7,8 +7,19 @@ FaceGuard is an Apple Watch application that will help users track how often the
 ### Languages
 The development of FaceGuard will be done on XCode and will be written in Apple's Swift programming language. We do not expect to use any other languages at this time.
 
-### Frameworks, Libraries, APIs
-We will be using the WatchKit framework for most of the work done on the watch. SwiftUI will be used for building the user interface within the watch app. To get the motion data, we will be using the framework called CoreMotion which is built into Swift. When we get to implement the database we will use MongoDB Realm iOS SDK.
+### Frameworks, Libraries, APIs, SDKs
+
+#### WatchKit Framework
+We will be using the WatchKit framework for most of the work done on the watch. The WatchKit framework will allow us to use many watchOS features such as background task manager and accessing the Digital Crown. WatchKit framework also allows us to access device-specific information about the Apple Watch running our app, register remote notifications among many other features. The WatchKit framework is essential for any Apple Watch application.
+
+#### SwiftUI
+To create our user interface we will be using Apple's SwiftUI. SwiftUI is designed to build user interfaces for any Apple device. We will use its tools and APIs to create our watch app. 
+
+#### CoreMotion Framework
+To get the motion data, we will be using the framework called CoreMotion which is built into Swift. Core Motion reports motion- and environment-related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We will use the Core Motion framework to get the motion data for our app.
+
+#### MongoDB Realm iOS SDK
+The MongoDB Realm iOS SDK enables client applications on the iOS, macOS, tvOS, and watchOS platforms to access data stored in local realms and interact with MongoDB Realm services. We will use the features provided by MongoDB Realm SDK to store our data into a database and also to process it.
 
 ### Code Repository Organization
 TODO: Aron
@@ -50,7 +61,6 @@ TODO:
 TODO: add in more deliverables
 
 #### Sprint 1
-
 * Create basic UI
 * Display basic motion data in real time on the UI 
 
