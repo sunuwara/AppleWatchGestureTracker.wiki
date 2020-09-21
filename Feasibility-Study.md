@@ -1,12 +1,12 @@
 ### Overview
 
-FaceGuard is an Apple Watch application that will help users track how often they are touching their face as well other objects. The application will use different tools and frameworks to detect the movement, sound, and/or location to provide data that can be used to provide meaningful suggestions and data to users. Also, FaceGuard is just for a temporary name for our application. We will be naming our application with a different name because we found out there was already an app called faceguard. So, for now, we are just using that name until we find something awesome name.
+DecontaminAide is an Apple Watch application that will help users track how often they are touching their face as well other objects. The application will use different tools and frameworks to detect the movement, sound, and/or location to provide data that can be used to provide meaningful suggestions and data to users.
 
 # Technical Content
 
 ### Languages
 
-The development of FaceGuard will be done on XCode and will be written in Apple's Swift programming language. We do not expect to use any other languages at this time.
+The development of DecontaminAide will be done on XCode and will be written in Apple's Swift programming language. We do not expect to use any other languages at this time.
 
 ### Frameworks, Libraries, APIs, SDKs
 
