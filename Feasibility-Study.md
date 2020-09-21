@@ -15,8 +15,15 @@ We will be using the WatchKit framework for most of the work done on the watch. 
 #### SwiftUI
 To create our user interface we will be using Apple's SwiftUI. SwiftUI is designed to build user interfaces for any Apple device. We will use its tools and APIs to create our watch app. 
 
-#### CoreMotion Framework
-To get the motion data, we will be using the framework called CoreMotion which is built into Swift. Core Motion reports motion- and environment-related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We will use the Core Motion framework to get the motion data for our app.
+#### Core Motion Framework
+To get the motion data, we will be using the framework called Core Motion which is built into Swift. Core Motion reports motion- and environment-related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We will use the Core Motion framework to get the motion data for our app.
+
+#### Core Location Framework
+TODO: we need to decide whether to implement this or not?
+We will be using the framework called Core Location to obtain the geographic location of the user. We will use this information to send reminders to wear masks in public.
+
+#### Sound Analysis Framework
+We will be using the Sound Analysis framework to detect different sounds. We will use this information to provide suggestions to the user. For example, reminder to wash hands after coughing or set timer for when hand washing is detected.
 
 #### MongoDB Realm iOS SDK
 The MongoDB Realm iOS SDK enables client applications on the iOS, macOS, tvOS, and watchOS platforms to access data stored in local realms and interact with MongoDB Realm services. We will use the features provided by MongoDB Realm SDK to store our data into a database and also to process it.
@@ -58,27 +65,35 @@ TODO:
 # Sprint Planning
 
 ### Deliverables / Milestones
-TODO: add in more deliverables
 
 #### Sprint 1
-* Create basic UI
-* Display basic motion data in real time on the UI 
+* Create a basic UI - set up the layout of the app
+* Implement motion detection to retrieve some data
+* Display basic motion data in real time on the UI
 
 #### Sprint 2
-* Recognize hand movement towards face 
+* Recognize hand movement towards face
+* Recognize hand movement towards objects
+* Add location detection feature to send reminder to wear mask - maybe?
+* Start setting up the database 
 
 #### Sprint 3
 * More advanced movement and sound recognition (ex: coughing into hand)
+* Add wash hand reminder feature
+* Add timer for when user is washing hands
 * Distinguish touching face vs touching head
 * Integrate database to store user data
 
 #### Sprint 4
+* Testing and Bugs
+* Refine all features as needed
 * Gather and present data to the user
 * Notifying user of bad actions taken
 
 #### Sprint 5
 * Obtain paid apple developer account
 * Get uploaded to app store under P&G's name
+* Documentation / Polishing
 
 #### Sprint 6
 * Presentation and project submission
