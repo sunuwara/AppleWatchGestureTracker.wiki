@@ -45,7 +45,7 @@ This branch will contain the currently developing version in the sprint. All loc
 
 ### System Organization
 `TODO: add more about the organization of the software. UI layout, data collection, notification timings, etc`
-When opened, Face Guard will show statistics of how often the user touches their face, washes hands, etc. The user interface will be user friendly and simple to understand. Our main goal is to accurately track different gestures and help users to avoid touching their face. The collected data will store securely and in private. We will not share user data and it will be only use to improve user experience. We will notify the user if they are touching their face more often and remind them to wash their hands. We will also provide daily as well as weekly collected data.
+When opened, DecontaminAide will show statistics of how often the user touches their face, washes hands, etc. The user interface will be user friendly and simple to understand. Our main goal is to accurately track different gestures and help users to avoid touching their face. The collected data will store securely and in private. We will not share user data and it will be only used to improve user experience. The application will notify the user if they are touching their face more often and also remind them to wash their hands. It will also provide daily as well as weekly collected data.
 
 ### Data Storage and Deployment
 `TODO: Aron add more information on the handling and implementing the database and also our deployment plan`
