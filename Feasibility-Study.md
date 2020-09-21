@@ -29,28 +29,22 @@ We will be using the Sound Analysis framework to detect different sounds. We wil
 The MongoDB Realm iOS SDK enables client applications on the iOS, macOS, tvOS, and watchOS platforms to access data stored in local realms and interact with MongoDB Realm services. We will use the features provided by MongoDB Realm SDK to store our data into a database and also to process it.
 
 ### Code Repository Organization
-TODO: Aron
-#### Branching
+
+Following the Scrum project management, the code repository will be organized into a master branch, six sprint branches and a story/develop branch. Branching strategy for scrum below. Our folder structure will contain the main app, features, documentation, and test. In order to keep our code repository clean commits are made with meaningful messages and merge requests will be reviewed and approved by at least one team member in each branch.
+
+
 
 #### Master
 The master branch will be the most stable version after each sprint. Before any code is merged into this branch, it will be reviewed and approved by Karan Tamang.
 
+#### Sprint #
+We will have a branch for each sprint we are currently on. Each sprint branch will contain the latest stable version for that sprint until the sprint is done. A new sprint branch will be created before starting that sprint. This branch will be merged into the Master branch at the end of the sprint and before any code is merged into this branch, it will be reviewed and approved by at least two team members.
+
 #### Develop
-This branch will contain the latest stable version in the current sprint. Before any code is merged into this branch, it will be reviewed and approved by at least two team members.
+This branch will contain the currently developing version in the sprint. All local branch split will be done from this branch. Before any code is merged into this branch, it will be reviewed and approved by at least one team member.
 
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
 
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
-#### Sprint 1
-This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+#### Documentation
 
 ### System Organization
 When opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. Our main goal is to accurately track different gestures.
