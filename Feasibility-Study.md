@@ -30,6 +30,27 @@ The MongoDB Realm iOS SDK enables client applications on the iOS, macOS, tvOS, a
 
 ### Code Repository Organization
 TODO: Aron
+#### Branching
+
+#### Master
+The master branch will be the most stable version after each sprint. Before any code is merged into this branch, it will be reviewed and approved by Karan Tamang.
+
+#### Develop
+This branch will contain the latest stable version in the current sprint. Before any code is merged into this branch, it will be reviewed and approved by at least two team members.
+
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
+#### Sprint 1
+This branch will contain the version until sprint 1 is complete. This branch will be merged into the Develop branch and before any code is merged into this branch, it will be reviewed and approved by at least one team member. All local branch split will be done from this branch.
 
 ### System Organization
 When opened, Face Guard will show statistics of how often the user touches their face, washes hands, ect. Our main goal is to accurately track different gestures.
@@ -85,7 +106,7 @@ TODO:
 * Integrate database to store user data
 
 #### Sprint 4
-* Testing and Bugs
+* Final Testing and Bugs
 * Refine all features as needed
 * Gather and present data to the user
 * Notifying user of bad actions taken
