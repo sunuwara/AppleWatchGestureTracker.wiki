@@ -47,8 +47,7 @@ This branch will contain the currently developing version in the sprint. All loc
 When opened, DecontaminAide will show statistics of how often the user touches their face, washes hands, etc. The user interface will be user friendly and simple to understand. Our main goal is to accurately track different gestures and help users to avoid touching their face. The collected data will store securely and in private. We will not share user data and it will be only used to improve user experience. The application will notify the user if they are touching their face more often and also remind them to wash their hands. It will also provide daily as well as weekly collected data.
 
 ### Data Storage and Deployment
-`TODO: Aron add more information on the handling and implementing the database and also our deployment plan`
-We will be using MongoDB to store user data once we get to a point where we will need to store that for a long period of time. We can then use that data to provide advanced statistics or even just basic numbers to show the user.
+If our project progresses on time, our plan is to use MongoDB as our database to store that for a long period of time. We can then use that data to provide advanced statistics or make intelligent suggestions to show the user. We decided to use MongoDB because they have the Realm iOS SDK and P&G uses it for their database. Our deployment plan is not concrete right now, but our plan is to get a paid Apple Developer account through P&G and deploy our app to the app store under P&G's name.
 
 ### Non-trivial Requirement
 
