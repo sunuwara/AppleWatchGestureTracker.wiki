@@ -35,6 +35,6 @@ Our team, with the sponsorship of P&G, is creating an Apple Watch application de
 ## Mitchell Piazza:
 ## Jessica Ricksgers:
 ## Aron Sunuwar:
-## Karan Tamang:
+## For Karan, the team's communication with each other as well as with the sponsor is going well. As we all were busy this sprint, but we still managed to handle this sprint well. All team members are working hard and doing their given tasks. We will keep working hard and improving ourselves in our next sprint.
 
 # Conclusion:
