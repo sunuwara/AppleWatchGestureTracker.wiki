@@ -11,6 +11,7 @@ Our team, with the sponsorship of P&G, is creating an Apple Watch application de
 
 # Progress Reflection:
 Mitchell Piazza:
+
 Jessica Ricksgers:
 Aron Sunuwar:
 Karan's goal for this sprint is to get familiar with Swift, Xcode, and other tools that we will be using in our project. Since Karan is in charge of making sure the code in the master branch is bug-free, so he wants to learn different tools to test our codes.
