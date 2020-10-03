@@ -10,15 +10,31 @@ Our team, with the sponsorship of P&G, is creating an Apple Watch application de
 ## Displaying Motion
 
 # Progress Reflection:
+## Mitchell Piazza:
+## Jessica Ricksgers:
+## Aron Sunuwar:
+## Karan Tamang:
 
 # Problems Encountered:
+## Mitchell Piazza:
+## Jessica Ricksgers:
+## Aron Sunuwar:
+## Karan Tamang:
 
 # Projected Progress:
+## Mitchell Piazza:
+## Jessica Ricksgers:
+## Aron Sunuwar:
+## Karan Tamang:
 
 # Burn Down Chart Update:
 
 ## Summary:
 
 # Teamwork Reflections:
+## Mitchell Piazza:
+## Jessica Ricksgers:
+## Aron Sunuwar:
+## Karan Tamang:
 
 # Conclusion:
