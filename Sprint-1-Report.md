@@ -39,6 +39,8 @@ Karan Tamang:
 
 ## Burn Down Chart Update:
 
+![](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/burndown%20report.PNG)
+
 ## Teamwork Reflections:
 Mitchell Piazza:
 
