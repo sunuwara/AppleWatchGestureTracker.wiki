@@ -6,7 +6,7 @@ Mitchell Piazza:
 
 Jessica Ricksgers: my plan for the sprint was to focus on swiftUI, creating a basic functionality an application layout for users.
 
-Aron Sunuwar:
+Aron's goal for this sprint was to research and start implementing motion detection features, as well as testing the results on the watch.
 
 Karan Tamang:
 
