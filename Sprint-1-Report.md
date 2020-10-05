@@ -10,12 +10,6 @@ Aron's goal for this sprint was to research and start implementing motion detect
 
 Karan Tamang:
 
-### UI Layout
-
-### Data Collection
-
-### Displaying Motion
-
 ## Progress Reflection:
 Mitchell Piazza:
 
