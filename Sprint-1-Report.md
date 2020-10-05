@@ -2,7 +2,7 @@
 Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
-Mitchell Piazza:
+Mitchell's plan for this sprint was to communicate with the sponsor on our progress and keep the team on task and make sure everything gets done for the upcoming sprint report. He planned on doing some coding with CoreMotion.
 
 Jessica Ricksgers: my plan for the sprint was to focus on swiftUI, creating a basic functionality an application layout for users.
 
@@ -11,7 +11,7 @@ Aron's goal for this sprint was to research and start implementing motion detect
 Karan's goal was to learn more about core motion and implement the motion detection features. And also testing it on the apple watch.
 
 ## Progress Reflection:
-Mitchell Piazza:
+Mitchell thinks the team is going in the right direction and is making good progress. Learning CoreMotion and SwiftUI isn't easy since it is new to most people on the team, but we are doing a great job on the problem solving and getting stuff done. So far in the project, Mitchell has coded the main functionality of CoreMotion to display the motion data to the user, which is the core of our entire project. Another thing is that we need to be better on knowing exactly what to tell the sponsor when the meeting comes up.
 
 Jessica Ricksgers: Overall, while I think we've gotten off to a slow start learning swift and getting familiar with Xcode, I believe we're on track. I think one thing to focus on is creating an agenda for our sponsor meeting so we know what to talk about.
 
@@ -20,7 +20,7 @@ Aron Sunuwar:
 Karan Tamang: I think the progress of the team to date is going well. We are on a right track according to our sprint planning. One thing we can improve is to track what we are working in the zenhub. Sometimes we forget to create issues when we work on something.
 
 ## Problems Encountered:
-Mitchell Piazza:
+Mitchell encountered some problems when it came to building the project at first. There were issues with the signing becuase we were all using individual Apple ID's so the certificates weren't working. To fix this, we created a central Apple ID that we all can sign into and build the project from there, Aron did a great job of finding a work around for this. Another problem Mitchell encountered was a SwiftUI problem. When he was trying to display the values to the user on the UI, it was giving him a problem where it wouldn't update the variables because the UI wasn't correctly listening to the motion class for the values. In the end he ended up fixing this problem once he learned more about variable types in swift. 
 
 Jessica Ricksgers: since I am the only member without a Mac, I've been using Grand Valleys remote Maclab to gain access to Xcode. what I did not realize until later in the sprint, is that because GVSU's local macs do not have the most recent version of Xcode, some swiftUI commands were not recognized and the most recent WatchOS version (7.0) was not supported. Luckily, I've been in contact with IT and they've been really helpful getting it updated. Hopefully, that will be soon (yay!). 
 
@@ -29,7 +29,7 @@ Aron Sunuwar:
 Karan Tamang: The significant problem that I encountered was that Xcode didn't recognize my device when I tried to test on my apple watch. I did some research and finally, I was able to test new features on my device. 
 
 ## Projected Progress:
-Mitchell Piazza:
+Mitchell projects that we will be able to take in all the data we are able to produce now and look for trends to see what the data actually looks like when someone is touching their face. Right now it is just a bunch of numbers that are being logged, but in the next spring he thinks that we will be able to make sense of it all. We had some issues with getting rolling, but now that those are all out of the way, we will be able to tackle more than we did in the last sprint.
 
 Jessica Ricksgers: I hope to increase my velocity for sprint 2 to make up some time lost to problems faced in sprint 1. overall, the amount of tasks I have are very reasonable.
 
@@ -42,7 +42,7 @@ Karan Tamang:
 ![](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/burndown%20report.PNG)
 
 ## Teamwork Reflections:
-Mitchell Piazza:
+Mitchell likes the communication that is set up for the team. We have a discord that we are using which seems to be a little more casual than the Slack channel and more responsive, since we all already used discord. One thing we could improve on is being all on the same page for our sponsor meetings that are every Friday. The sponsor mentioned how we should have a clear plan when we come to him and we should know what to tell him. Mitchell will take steps in the future to make sure this is a reality.
 
 Jessica Ricksgers: Team communication is going very well. we plan on making a better effort to update zenhub day-to-day so we have a more accurate burnout chart. 
 
