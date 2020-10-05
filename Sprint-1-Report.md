@@ -8,7 +8,7 @@ Jessica Ricksgers: my plan for the sprint was to focus on swiftUI, creating a ba
 
 Aron's goal for this sprint was to research and start implementing motion detection features, as well as testing the results on the watch.
 
-Karan Tamang:
+Karan's goal was to learn more about core motion and implement the motion detection features. And also testing it on the apple watch.
 
 ## Progress Reflection:
 Mitchell Piazza:
@@ -17,7 +17,7 @@ Jessica Ricksgers: Overall, while i think we've gotten off to a slow start learn
 
 Aron Sunuwar:
 
-Karan Tamang:
+Karan Tamang: I think the progress of the team to date is going well. We are on a right track according to our sprint planning. One thing we can improve is to track what we are working in the zenhub. Sometimes we forget to create issues when we work on something.
 
 ## Problems Encountered:
 Mitchell Piazza:
