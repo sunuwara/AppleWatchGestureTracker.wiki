@@ -17,7 +17,7 @@ Jessica Ricksgers: Overall, while i think we've gotten off to a slow start learn
 
 Aron Sunuwar:
 
-Karan's goal for this sprint is to get familiar with Swift, Xcode, and other tools that we will be using in our project. Since Karan is in charge of making sure the code in the master branch is bug-free, so he wants to learn different tools to test our codes.
+Karan Tamang:
 
 ## Problems Encountered:
 Mitchell Piazza:
