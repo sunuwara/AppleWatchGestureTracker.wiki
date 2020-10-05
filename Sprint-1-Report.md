@@ -46,7 +46,7 @@ Mitchell likes the communication that is set up for the team. We have a discord 
 
 Jessica believes Team communication is going very well. she wants the team to make a better effort to update zenhub day-to-day so they have a more accurate burnout chart. 
 
-Aron Sunuwar:
+The teamwork and communication has been good so far. Holding team meetings on Discord is easier that Slack so the team prefers Discord. The meetings with the sponsor has been okay, however we do need to work on improving our communication with him. Each team members were busy this sprint but the team did well managing their issues and getting the sprint completed. As a team we all need to work on tracking the issues better on Zenhub (creating issues, estimating, assigning yourself, etc.) in order for our burndown chart to be more accurate and meaningful.
 
 For Karan, the team's communication with each other as well as with the sponsor is going well. As all team members were busy this sprint, but the team still managed to handle this sprint well. All team members are working hard and doing their given tasks. The team will keep improving and try to give the best in the next sprint.
 
