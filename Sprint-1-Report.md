@@ -13,7 +13,7 @@ Karan's goal was to learn more about core motion and implement the motion detect
 ## Progress Reflection:
 Mitchell Piazza:
 
-Jessica Ricksgers: Overall, while i think we've gotten off to a slow start learning swift and getting familiar with Xcode, i believe we're on track. i think one thing to focus on is creating an agenda for our sponsor meeting so we know what to talk about.
+Jessica Ricksgers: Overall, while I think we've gotten off to a slow start learning swift and getting familiar with Xcode, I believe we're on track. I think one thing to focus on is creating an agenda for our sponsor meeting so we know what to talk about.
 
 Aron Sunuwar:
 
@@ -22,16 +22,16 @@ Karan Tamang: I think the progress of the team to date is going well. We are on 
 ## Problems Encountered:
 Mitchell Piazza:
 
-Jessica Ricksgers: since i am the only member without a Mac, I've been using Grand Valleys remote Maclab to gain access to Xcode. what i did not realize until later in the sprint, is that because GVSU's local macs do not have the most recent version of Xcode, some swiftUI commands were not recognized and the most recent WatchOS version (7.0) was not supported. Luckily, I've been in contact with IT and they've been really helpful getting it updated. Hopefully that will be soon (yay!). 
+Jessica Ricksgers: since I am the only member without a Mac, I've been using Grand Valleys remote Maclab to gain access to Xcode. what I did not realize until later in the sprint, is that because GVSU's local macs do not have the most recent version of Xcode, some swiftUI commands were not recognized and the most recent WatchOS version (7.0) was not supported. Luckily, I've been in contact with IT and they've been really helpful getting it updated. Hopefully, that will be soon (yay!). 
 
 Aron Sunuwar:
 
-Karan Tamang:
+Karan Tamang: The significant problem that I encountered was that Xcode didn't recognize my device when I tried to test on my apple watch. I did some research and finally, I was able to test new features on my device. 
 
 ## Projected Progress:
 Mitchell Piazza:
 
-Jessica Ricksgers: i hope to increase my velocity for sprint 2 to make up some time lost to problems faced in sprint 1. overall, the amount of tasks i have are very reasonable.
+Jessica Ricksgers: I hope to increase my velocity for sprint 2 to make up some time lost to problems faced in sprint 1. overall, the amount of tasks I have are very reasonable.
 
 Aron Sunuwar:
 
