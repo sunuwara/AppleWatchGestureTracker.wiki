@@ -35,7 +35,7 @@ Jessica Ricksgers: I hope to increase my velocity for sprint 2 to make up some t
 
 Aron Sunuwar:
 
-Karan Tamang:
+Karan's velocity for the sprint2 will increase. In sprint1, he was unable to test on his watch. So fixing this problem took a huge amount of time in sprint1. Since he is now able to test on his device so, now he can focus on adding more features and testing.
 
 ## Burn Down Chart Update:
 
