@@ -17,7 +17,7 @@ Jessica Ricksgers: Overall, while I think we've gotten off to a slow start learn
 
 Aron Sunuwar:
 
-Karan Tamang: I think the progress of the team to date is going well. We are on a right track according to our sprint planning. One thing we can improve is to track what we are working in the zenhub. Sometimes we forget to create issues when we work on something.
+For Karan, he thinks the progress of the team to date is going well. The team is on a right track according to the sprint planning. One thing the team can improve is to track each team member's work in the zenhub. Sometimes team members forget to create issues when working on something.
 
 ## Problems Encountered:
 Mitchell encountered some problems when it came to building the project at first. There were issues with the signing becuase we were all using individual Apple ID's so the certificates weren't working. To fix this, we created a central Apple ID that we all can sign into and build the project from there, Aron did a great job of finding a work around for this. Another problem Mitchell encountered was a SwiftUI problem. When he was trying to display the values to the user on the UI, it was giving him a problem where it wouldn't update the variables because the UI wasn't correctly listening to the motion class for the values. In the end he ended up fixing this problem once he learned more about variable types in swift. 
