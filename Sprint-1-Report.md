@@ -48,6 +48,6 @@ Jessica Ricksgers: Team communication is going very well. we plan on making a be
 
 Aron Sunuwar:
 
-For Karan, the team's communication with each other as well as with the sponsor is going well. As we all were busy this sprint, but we still managed to handle this sprint well. All team members are working hard and doing their given tasks. We will keep improving ourselves and try to give the best in our next sprint.
+For Karan, the team's communication with each other as well as with the sponsor is going well. As all team members were busy this sprint, but the team still managed to handle this sprint well. All team members are working hard and doing their given tasks. The team will keep improving and try to give the best in the next sprint.
 
 ## Conclusion:
