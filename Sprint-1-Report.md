@@ -19,7 +19,7 @@ Jessica thinks the team got off to a slow start learning Swift and getting famil
 
 Aron believes that the team has done well meeting the goals of this sprint so far through each of the members busy schedules. The project did seem to start off slow but he believes that this was because our goal this sprint was only to lay a basic foundation. Aron is glad that the team had the time during this sprint to sort out some issues, before the project starts really picking up. For this sprint, the motion detection is working and detecting movements but the upcoming goals will be to get meaningful information from the data and implement specific movement detections. Some other things we need to work on for the next sprint are client communication and issue tracking on Zenhub.
 
-For Karan, he thinks the progress of the team to date is going well. The team is on the right track according to the sprint planning. One thing the team can improve is to track each team member's work in the Zenhub. Sometimes we forget to create and update issues when working on something.
+Karan thinks that the progress of the team to date is going well. The team has completed the task that we planned for the sprint1. The task for the sprint1 was to detect the motion using a physical device. The team is on the right track. The thing the team can improve is on communication with the sponsor and keeping track of each team member's work in the Zenhub. Sometimes we forget to create and update issues when working on something.
 
 ## Problems Encountered:
 
