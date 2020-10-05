@@ -39,7 +39,7 @@ Jessica hopes to increase her velocity for sprint 2 to make up some time lost to
 
 The velocity for Aron will increase for the next sprint. This sprint we were only aiming to get some data from the motion detection and since we had an issue with not being able to test on our watch, as a team we weren’t able to get more done. Fixing the project building issue took a significant amount of time this sprint, but with the initial issues all figured out he expects the next sprint to be busier with more features to work on.
 
-Karan's velocity for the sprint 2 will increase. In sprint 1, he was unable to test on his watch so fixing this problem took a huge amount of time in sprint 1. He is now able to test on his device and can focus on adding more features and testing.
+As we planned for sprint1, we were able to complete the task to access the data using the watch's accelerometer and gyroscope. In sprint 1, Karan spent a huge amount of time fixing the issue that he had with the Xcode. Xcode did not recognize his device. After doing research on Apple's documentation and other developers' review, he is now able to test on his device. Now that issue is fixed, so he will focus on adding more features and testing in sprint2. Karan's velocity for the sprint2 will increase. 
 
 ## Burndown Chart Update:
 
@@ -54,5 +54,6 @@ Jessica believes the team communication is going very well. She wants the team t
 In Aron's perspective the teamwork and communication has been good so far. Holding team meetings on Discord is easier than Slack so the team prefers Discord. The meetings with the sponsor has been alright, however we do need to work on improving our communication with him. Each team members were busy this sprint but the team did well managing their issues and getting the sprint completed. As a team we all need to work on tracking the issues better on Zenhub (creating and updating issues, estimating, assigning yourself, etc.) in order for our burndown chart to be more accurate and meaningful.
 
 Karan believes that the team's communication with each other as well as with the sponsor is going well. Mostly we use discord since we all use discord for other GVSU courses. Discord is very easy to use as well as the tools that discord has are very useful, such as a voice channels, where the team can communicate when it is necessary. All team members were busy this sprint, but the team still managed to handle this sprint well. All team members are working hard and doing their given tasks. The team will keep improving and try to give the best in the next sprint.
+
 ## Conclusion:
 
