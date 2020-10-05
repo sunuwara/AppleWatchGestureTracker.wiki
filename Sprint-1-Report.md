@@ -24,7 +24,7 @@ Mitchell encountered some problems when it came to building the project at first
 
 Jessica is the only member without a Mac and has been using Grand Valleys remote Maclab to gain access to Xcode. what she did not realize until later in the sprint, is that because GVSU's local macs do not have the most recent version of Xcode, some swiftUI commands are not recognized and the most recent WatchOS version (7.0) is not supported. Luckily, she's been in contact with IT and they've been really helpful getting it updated. Hopefully, that will be soon (yay!). 
 
-Aron Sunuwar:
+The initial challenges for Aron was getting used to Swift and building projects on Xcode. The team experienced an issue with building the project and testing on device because Apple set a limit for the number of app ids free developer accounts can create. This was a critical issue because CoreMotion framework requires testing using a physical watch and using a simulator is useless for getting any motion data. He found Xcode’s settings very complicated specially for a beginners and the resources found about this issue were outdated and not helpful. One solution to fix this issue was to pay $100 for a paid developer account but Aron was able to come up with a solution by properly changing the project settings and ensuring the team follows the proper steps to fix the issue.
 
 The significant problem that Karan encountered was that Xcode didn't recognize his device when he tried to test on his apple watch. He did some research and finally, he was able to test new features on his device.
 
