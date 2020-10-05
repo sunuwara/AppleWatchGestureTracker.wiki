@@ -49,7 +49,7 @@ As we planned for sprint1, we were able to complete the task to access the data 
 
 Mitchell likes the communication that is set up for the team. We have a Discord that we are using which seems to be a little more casual than the Slack channel and more responsive, since we all already used Discord. One thing we could improve on is being all on the same page for our sponsor meetings that are every Friday. The sponsor mentioned how we should have a clear plan when we come to him and we should know what to tell him. Mitchell will take steps in the future to make sure this is a reality.
 
-Jessica believes the team communication is going very well. She wants the team to make a better effort to update Zenhub day-to-day so they have a more accurate burndown chart. 
+Jessica believes the team communication is going very well. She wants the team to make a better effort to update Zenhub day-to-day so they have a more accurate burndown chart. she enjoys the efficiency of using discord since it has an easy built in voice channel to hold team meetings. 
 
 In Aron's perspective the teamwork and communication has been good so far. Holding team meetings on Discord is easier than Slack so the team prefers Discord. The meetings with the sponsor has been alright, however we do need to work on improving our communication with him. Each team members were busy this sprint but the team did well managing their issues and getting the sprint completed. As a team we all need to work on tracking the issues better on Zenhub (creating and updating issues, estimating, assigning yourself, etc.) in order for our burndown chart to be more accurate and meaningful.
 
