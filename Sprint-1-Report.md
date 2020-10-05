@@ -26,7 +26,7 @@ Jessica Ricksgers: since I am the only member without a Mac, I've been using Gra
 
 Aron Sunuwar:
 
-Karan Tamang: The significant problem that I encountered was that Xcode didn't recognize my device when I tried to test on my apple watch. I did some research and finally, I was able to test new features on my device. 
+The significant problem that Karan encountered was that Xcode didn't recognize his device when he tried to test on his apple watch. He did some research and finally, he was able to test new features on his device.
 
 ## Projected Progress:
 Mitchell projects that we will be able to take in all the data we are able to produce now and look for trends to see what the data actually looks like when someone is touching their face. Right now it is just a bunch of numbers that are being logged, but in the next spring he thinks that we will be able to make sense of it all. We had some issues with getting rolling, but now that those are all out of the way, we will be able to tackle more than we did in the last sprint.
