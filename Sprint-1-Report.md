@@ -31,7 +31,7 @@ Karan Tamang:
 ## Projected Progress:
 Mitchell Piazza:
 
-Jessica Ricksgers:
+Jessica Ricksgers: i hope to increase my velocity for sprint 2 to make up some time lost to problems faced in sprint 1. overall, the amount of tasks i have are very reasonable.
 
 Aron Sunuwar:
 
@@ -44,7 +44,7 @@ Karan Tamang:
 ## Teamwork Reflections:
 Mitchell Piazza:
 
-Jessica Ricksgers:
+Jessica Ricksgers: Team communication is going very well. we plan on making a better effort to update zenhub day-to-day so we have a more accurate burnout chart. 
 
 Aron Sunuwar:
 
