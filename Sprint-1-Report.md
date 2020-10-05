@@ -33,7 +33,7 @@ Mitchell projects that we will be able to take in all the data we are able to pr
 
 Jessica hopes to increase her velocity for sprint 2 to make up some time lost to problems faced in sprint 1. overall, the amount of tasks she has are very reasonable.
 
-Aron Sunuwar:
+The velocity for Aron will increase for the next sprint. This sprint we were only aiming to get some data from the motion detection and since we had an issue with not being able to test on our watch, we all weren’t able to get more done. Fixing the project building issue took a significant amount of time this sprint for Aron. However, with the initial issues all figured out he expects next sprint to be busier with more features to work on.
 
 Karan's velocity for the sprint2 will increase. In sprint1, he was unable to test on his watch. So fixing this problem took a huge amount of time in sprint1. Since he is now able to test on his device so, now he can focus on adding more features and testing.
 
