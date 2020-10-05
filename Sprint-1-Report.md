@@ -53,7 +53,6 @@ Jessica believes the team communication is going very well. She wants the team t
 
 In Aron's perspective the teamwork and communication has been good so far. Holding team meetings on Discord is easier than Slack so the team prefers Discord. The meetings with the sponsor has been alright, however we do need to work on improving our communication with him. Each team members were busy this sprint but the team did well managing their issues and getting the sprint completed. As a team we all need to work on tracking the issues better on Zenhub (creating and updating issues, estimating, assigning yourself, etc.) in order for our burndown chart to be more accurate and meaningful.
 
-For Karan, the team's communication with each other as well as with the sponsor is going well. All team members were busy this sprint, but the team still managed to handle this sprint well. All team members are working hard and doing their given tasks. The team will keep improving and try to give the best in the next sprint.
-
+Karan believes that the team's communication with each other as well as with the sponsor is going well. Mostly we use discord since we all use discord for other GVSU courses. Discord is very easy to use as well as the tools that discord has are very useful, such as a voice channels, where the team can communicate when it is necessary. All team members were busy this sprint, but the team still managed to handle this sprint well. All team members are working hard and doing their given tasks. The team will keep improving and try to give the best in the next sprint.
 ## Conclusion:
 
