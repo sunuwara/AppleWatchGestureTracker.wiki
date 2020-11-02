@@ -8,7 +8,7 @@ Jessica's plan for this sprint was to continue working on push notifications for
 
 Aron's goal for this sprint was to research ways to improve the current face touch detection and implement it to the app. The initial idea was to look at Apple's Core ML framework to implement machine learning on the motion data and to detect face touch using the machine learning model. Aron also intended on getting the watch to continue tracking while the screen goes off as well as setting up the database and integrating it to the app.
 
-Karan
+In this sprint, Karan intended to monitor the user's geographic region. He wanted to get the basic function such as if the user is out of the home. Using the home address, he wants to create geofence so that watch will know if the user's current location is within the created geofence region. He also wanted to implement if the user is nearby public/risky places.
 
 ## Progress Reflection:
 
