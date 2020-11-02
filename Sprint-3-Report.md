@@ -38,7 +38,7 @@ Jessica plans to finish and polish the notifications for next sprint.
 
 Aron 
 
-Karan's projected progress is going to add more location-based features. Once the database is created, he will use the stored home address. He also planned to work on nearby places and risky areas and Jessica will use that to implement reminder notification to let the user wear masks and etc.
+Karan's projected progress is going to add more location-based features. Once the database is created, he will use the stored home address. He also planned to work on nearby places and risky areas and Jessica will use that to implement notification to remind the user to wear masks and etc.
 
 ## Burndown Chart Update:
 
