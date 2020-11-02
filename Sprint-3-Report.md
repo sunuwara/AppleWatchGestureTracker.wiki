@@ -52,7 +52,7 @@ Jessica thinks the team collaboration is going very well. she also notices that 
 
 Aron 
 
-Karan
+Karan thinks that the team has done great progress. Especially, communicating with team members and sharing the progress and issues that each member have. Meetings with sponsor are going well. Overall, the team knows their task and they are working hard regardless of busy schedules.
 
 ## Conclusion:
 
