@@ -34,7 +34,7 @@ Karan was very busy this sprint with midterms and other projects. After getting 
 
 Mitchell's project progress is going to be to refine the machine learning algorithm for detecting sound and make it detect more noises. This is going to require much more data that he is going to have to get creative with obtaining. His current plan is to find more resources online or ask some of his team members for some audio of them scratching their head or coughing. Another thing Mitchell is going to do is instead of just telling the user that they coughed, he wants to implement some sort of counter to say how many times they coughed into their hand or into their arm.
 
-Jessica plans to finish and polish the notifications for next sprint. 
+Jessica plans to finish and polish the notifications for next sprint. this will include allowing notifications to be pushed based on location, allowing the user to create their own reminders, and incorporating the logo she created.  
 
 Aron 
 
@@ -56,4 +56,4 @@ Karan
 
 ## Conclusion:
 
-Sprint 3 was very Successful. All issues for the sprint were finished even though it came close to the wire at the end. Mitchell trained a core ML model to detect sneezes and coughs. Aron has been working on creating a data set for a more accurate detection threshold. Karan has been implementing location tracking so we can push notifications based on location and potentially track hot spots of cough by the user. jessica has been creating a notification system to integrate with location detection.  
+Sprint 3 was very Successful. All issues for the sprint were finished even though it came close to the wire at the end. Mitchell trained a core ML model to detect sneezes and coughs. Aron has been working on creating a data set for a more accurate detection threshold. Karan has been implementing location tracking so we can push notifications based on location and potentially track hot spots of cough by the user. Jessica has been creating a notification system to integrate with location detection.  
