@@ -1,4 +1,3 @@
-# Sprint 3 Report
 Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
@@ -7,7 +6,7 @@ During this sprint, Mitchell projected to get the sound analysis working when th
 
 Jessica's plan for this sprint was to continue working on push notifications for the app, and have them both location based and user editable. 
 
-Aron 
+Aron's goal for this sprint was to research ways to improve the current face touch detection and implement it to the app. The initial idea was to look at Apple's Core ML framework to implement machine learning on the motion data and to detect face touch using the machine learning model. Aron also intended on setting up the database and integrating it to the app this sprint.
 
 Karan
 
