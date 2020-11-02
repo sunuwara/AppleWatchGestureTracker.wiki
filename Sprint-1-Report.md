@@ -1,4 +1,3 @@
-# Sprint 1 Report
 Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
