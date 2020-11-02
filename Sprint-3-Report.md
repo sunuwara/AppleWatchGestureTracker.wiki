@@ -36,7 +36,7 @@ Mitchell's project progress is going to be to refine the machine learning algori
 
 Jessica plans to finish and polish the notifications for next sprint. this will include allowing notifications to be pushed based on location, allowing the user to create their own reminders, and incorporating the logo she created.  
 
-Aron 
+For the next sprint Aron plans on implementing the database because he wasn’t able to get to it this sprint and it looks like the other features do require a database. After that Aron will work on fine tuning the machine learning model for face touch detection.
 
 Karan's projected progress is going to add more location-based features. Once the database is created, he will use the stored home address. He also planned to work on nearby places and risky areas and Jessica will use that to implement notification to remind the user to wear masks and etc.
 
