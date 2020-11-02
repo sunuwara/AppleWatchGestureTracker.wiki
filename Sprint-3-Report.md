@@ -32,7 +32,7 @@ Karan
 
 ## Projected Progress:
 
-Mitchell
+Mitchell's project progress is going to be to refine the machine learning algorithm for detecting sound and make it detect more noises. This is going to require much more data that he is going to have to get creative with obtaining. His current plan is to find more resources online or ask some of his team members for some audio of them scratching their head or coughing. Another thing Mitchell is going to do is instead of just telling the user that they coughed, he wants to implement some sort of counter to say how many times they coughed into their hand or into their arm.
 
 Jessica plans to finish and polish the notifications for next sprint. 
 
