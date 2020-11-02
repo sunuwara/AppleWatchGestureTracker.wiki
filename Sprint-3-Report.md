@@ -16,7 +16,7 @@ Mitchell believes he made great progress. He took a lot of time to get the machi
 
 Jessica believes the team is getting some great progress on the project. she finished a skeleton for the notification system so she can collaborate with Karan next sprint to incorporate location based notifications. 
 
-Aron 
+Aron thinks that the project is going well so far. Each team member has been learning a lot on topics such as machine learning, location tracking, notifications and about Apple development. Personally, Aron believes that he achieved a lot with enabling background tracking through HealthKit workout sessions and adding it to project settings, and also implementing machine learning model using Core ML and Create ML. He is disappointed that the machine learning model doesn’t seem to improve the face touch detection as much as he hoped, but he believes that with more datasets the model could be better. Overall, despite the challenges faced during this sprint Aron believes that the team made good progress.
 
 Karan believes he made decent progress on this sprint. Countering different issues, he is able to get few features for this sprint. He planned to implement the user's proximity to the geographic region, but unfortunately, this feature does not work with the watch app. It will be in a todo list and will implement if we make an ios companion app. In the alternative, he uses the user's home address to calculate the distance from the user's current location. The home address is entered manually because we don't have a database created yet.
 
