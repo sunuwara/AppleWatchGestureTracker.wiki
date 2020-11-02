@@ -50,10 +50,10 @@ In Mitchell's opinion, the team is very good at staying in communication and kno
 
 Jessica thinks the team collaboration is going very well. she also notices that meetings with our sponsor are going much smoother now compared to the first two sprints. 
 
-Aron 
+Aron believes that the teamwork is good so far. All the team members know what they are supposed to be doing and they regularly communicate. With the scope of the project being kind of open ended, the team is doing a great job finding out what works and doesn’t work. Aron thinks that although it is frustrating to work with how limited Apple’s resources on finding the specific details on some features are, he is happy that the sponsor gave a challenging project to work on because the entire team is learning something new each sprint. 
 
 Karan thinks that the team is doing great. Especially, communicating with team members and sharing the progress and issues that each member have. Meetings with sponsor are going well. Overall, the team knows their task and they are working hard regardless of busy schedules.
 
 ## Conclusion:
 
-Sprint 3 was very Successful. All issues for the sprint were finished even though it came close to the wire at the end. Mitchell trained a core ML model to detect sneezes and coughs. Aron has been working on creating a data set for a more accurate detection threshold. Karan has been implementing location tracking so we can push notifications based on location and potentially track hot spots of cough by the user. Jessica has been creating a notification system to integrate with location detection.  
+Sprint 3 was very Successful. All issues for the sprint were finished even though it came close to the wire at the end. Mitchell trained a core ML model to detect sneezes and coughs. Aron has been working on implementing machine learning model for more accurate detection. Karan has been implementing location tracking so we can push notifications based on location and potentially track hot spots of cough by the user. Jessica has been creating a notification system to integrate with location detection.  
