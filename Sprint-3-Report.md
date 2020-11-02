@@ -1,4 +1,7 @@
-# intended Progress 
+# Sprint 2 Report
+Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
+
+## Intended Progress:
 
 Mitchell
 
@@ -8,7 +11,7 @@ Aron
 
 Karan
 
-# Progress Reflection
+## Progress Reflection:
 
 Mitchell
 
@@ -18,17 +21,7 @@ Aron
 
 Karan
 
-# Problems Encountered
-
-Mitchell 
-
-Jessica
-
-Aron
-
-Karan
-
-# Projected Progress
+## Problems Encountered:
 
 Mitchell
 
@@ -38,17 +31,29 @@ Aron
 
 Karan
 
-# Burndown Chart
+## Projected Progress:
 
+Mitchell
 
-# Teamwork Reflections
-
-Mitchell 
-
-Jessica
+Jessica 
 
 Aron 
 
 Karan
 
-# Conclusion
+## Burndown Chart Update:
+
+
+
+## Teamwork Reflections:
+
+Mitchell
+
+Jessica 
+
+Aron 
+
+Karan
+
+## Conclusion:
+
