@@ -3,7 +3,7 @@ Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
 
-Mitchell
+During this sprint, Mitchell projected to get the sound analysis working when the user raises their hand up to their face so it can detect something basic like a cough or a sneeze. He wanted to get the basic machine learning algorithm implemented inside the code and work on making a very great training model later. He also wanted to work on getting the watch to continue to track the movement when the screen is off but the application is still running.
 
 Jessica's plan for this sprint was to continue working on push notifications for the app, and have them both location based and user editable. 
 
@@ -13,7 +13,7 @@ Karan
 
 ## Progress Reflection:
 
-Mitchell
+Mitchell believes he made great progress. He took a lot of time to get the machine learning algorithm implemented into the code and it works great. Once a face touch is recognized, a streamed audio starts and it will compare the audio to the machine learning program and see if it can detect a cough. This is exactly what he wanted to get done, training the model and implementing it into the code. He also started to work on the tracking when the screen is off but took a break and Aron picked up the task and did a great job. He thinks that his progress this sprint was great considering it was mostly just speculation to see if this could even be done. He is happy with the progress made during this sprint.
 
 Jessica believes the team is getting some great progress on the project. she finished a skeleton for the notification system so she can collaborate with Karan next sprint to incorporate location based notifications. 
 
@@ -23,7 +23,7 @@ Karan
 
 ## Problems Encountered:
 
-Mitchell
+Mitchell encountered a problem where all of the audio files he was using to train the machine learning algorithm weren't being accepted by createML. Even though the example Apple used had used the same files that Mitchell was, it still wasn't working. He had to get around this by trying various methods of importing the audio files. First he tried to just download them from a website and that didn't work. Then he tried to convert them to a different file extension but to no avail. Finally what ended up working was taking a YouTube video of a sound effect such as a cough and converting it to an mp3 file and using that to train the data. this took a lot of trial and error as the createML process for sound is quite new. He also encountered problems implementing it into the code but after trial and error he eventually got it.
 
 Jessica didn't encounter any major problems, she just needs to lean on her team to test her progress since she doesn't have a apple watch. 
 
