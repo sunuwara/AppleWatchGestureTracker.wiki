@@ -56,4 +56,4 @@ Karan
 
 ## Conclusion:
 
-
+Sprint 3 was very Successful. All issues for the sprint were finished even though it came close to the wire at the end. Mitchell trained a core ML model to detect sneezes and coughs. Aron has been working on creating a data set for a more accurate detection threshold. Karan has been implementing location tracking so we can push notifications based on location and potentially track hot spots of cough by the user. jessica has been creating a notification system to integrate with location detection.  
