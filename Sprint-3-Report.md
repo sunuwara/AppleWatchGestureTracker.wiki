@@ -46,7 +46,7 @@ Karan
 
 ## Teamwork Reflections:
 
-Mitchell
+In Mitchell's opinion, the team is very good at staying in communication and knowing exactly what we need to get done. regardless of all of our busy schedules, he trusts that his team will get the work done that they say they will get done. We are having a great time just finding out what really is possible with the apple watch and everyone on the team understands that if a feature falls through because it isn't possible, then we can move on and not blame the person.  
 
 Jessica thinks the team collaboration is going very well. she also notices that meetings with our sponsor are going much smoother now compared to the first two sprints. 
 
