@@ -42,7 +42,7 @@ Karan
 
 ## Burndown Chart Update:
 
-
+![Burndown Chart Sprint 3](https://github.com/sunuwara/AppleWatchGestureTracker/blob/master/Images/burndownsprint3.PNG)
 
 ## Teamwork Reflections:
 
