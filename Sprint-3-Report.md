@@ -1,4 +1,4 @@
-# Sprint 2 Report
+# Sprint 3 Report
 Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
