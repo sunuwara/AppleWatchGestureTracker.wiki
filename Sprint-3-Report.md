@@ -18,7 +18,7 @@ Jessica believes the team is getting some great progress on the project. she fin
 
 Aron 
 
-Karan
+Karan believes he and the team made great progress on this sprint. Countering different issues, the team is able to get few features for this sprint. He thoughts to implement the user's proximity to geographic region, but unfortunately, this feature does not work with the watch app. It will be in a todo list and will implement if we make an ios companion app. In the alternative, he uses the user's home address to calculate the distance from the user's current location. The home address is entered manually because we don't have a database created yet.
 
 ## Problems Encountered:
 
