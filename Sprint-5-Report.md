@@ -26,7 +26,7 @@ Mitchell
 
 Jessica
 
-Aron
+Right at the start of this sprint or towards the end of last sprint there was a bug with the Face Touch ML model not working properly at all. So pretty much the entire sprint Aron's focus was around finding a solution to the Face Touch detection with machine learning. After spending few hours unsuccessfully looking for any information on the issue Aron considered dropping machine learning model. However, he decided to redo the entire Activity Classifier ML process from scratch. Getting the data took considerable amount of time specially because he decided to include standing face touch data for this iteration. Next issue Aron ran into was have an easily accessible resource to train the model due to not having high enough graphics on his personal computer. Finally after getting the model and implementing it he ran into the issue of the prediction output resulting in inconsistent results. For some runs the model returns the probability percent properly and sometimes it always outputs NaN - not available number. The reason for this is still unknown but some thoughts are that it could be issue with the build, Apple watch's OS version, and how/where model processes the machine learning. Aron concludes that the issue is definitely not due to the model or its implementation though because when the instance of the run is working properly, the ML model and its implementation detects and counts face touches from sitting and standing positions properly, with a slight lag for the probability to settle down sometimes.
 
 Karan
 
