@@ -36,7 +36,7 @@ Mitchell
 
 Jessica 
 
-Aron
+Aron's projected progress for end of project is to primarily work on documentation, reports, presentation and demo. He also intends on trying work a bit more to store user settings data and monthly face count. Since the semester is ending soon he likely won't have much time to work on any major features of the app.
 
 Karan
 
