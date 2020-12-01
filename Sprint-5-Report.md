@@ -6,7 +6,7 @@ Mitchell
 
 Jessica
 
-Aron's goal for this sprint was to fix the bug with Face Touch Machine Learning model, where there was an unknown reason for the the model not predicting face touch properly. It was also his goal to see if using machine learning to detect with cause more issues than benefits. Another feature Aron intended to work on was to implement storing simple user data into UserDefaults or workout data on HealthKit.
+Aron's goal for this sprint was to fix the bug with Face Touch Machine Learning model, where there was an unknown reason for the the model not predicting face touch properly. It was also his goal to see if using machine learning to detect with cause more issues than benefits. Another feature Aron intended to work on was to implement storing simple user data into UserDefaults or workout data on HealthKit. Also, Aron had to work on preparing his part of the video required by the sponsor during this sprint.
 
 Karan
 
@@ -50,7 +50,7 @@ Mitchell
 
 Jessica
 
-Aron
+Overall, Aron thinks that the team does well working together. Due to having Thanksgiving break there was less communication this sprint and we kind of weren't on top of tracking everything but the team did well to come back from the break ready to work. Aron thinks that the teamwork was specially good with planning and assigning roles quickly to complete the video for the sponsor.
 
 Karan
 
