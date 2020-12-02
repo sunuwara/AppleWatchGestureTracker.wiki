@@ -2,7 +2,7 @@ Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Intended Progress:
 
-Mitchell
+Mitchell's intended progress was to make the video for the sponsor during the sprint and try and work on small improvements to the code such as a counter for the coughs and sneezes. He also wanted to just make sure it was in good working condition since we are nearing the end of the project and it should be working as well as possible.
 
 Jessica
 
@@ -13,7 +13,7 @@ Karan’s intended goal for this sprint was to research an alternative database.
 
 ## Progress Reflection:
 
-Mitchell
+Mitchell was not able to make as much progress as he intended this sprint. With the holidays he was already a little bit behind in the amount of work and then he ran into a complication. Mitchell's roommate got Covid-19 and Mitchell was unable to go back to Allendale to grab his computer due to his roommate being quarantined, he was stuck at home. He had to spend a lot of time doing work that was able to be done from his phone such as research. He was able to make his part of the video for the sponsor but wasn't able to get his computer.
 
 Jessica
 
