@@ -23,7 +23,7 @@ Karan believes he made decent progress on this sprint. Due to the other classwor
 
 ## Problems Encountered:
 
-Mitchell
+Mitchell's problems he encountered were as mentioned earlier, he had to stay at home without his computer and was unable to work on some of the things he wanted to. Also we ran into some problems with sending the videos for them to be edited, but that was fixed by using google drive. I also ran into the issue that has been pretty constant throughout the project which was that there is really not much documentation from various users of people doing a similar thing. Most of the information is either in the official Apple documentation or just not there at all. 
 
 Jessica
 
@@ -33,7 +33,7 @@ Karan
 
 ## Projected Progress:
 
-Mitchell
+Mitchell plans to mostly work on the presentation and demo for the final presentations. He is also going to make sure the sound analyzer is working correctly and make sure it is able to stop correctly, as there might be a bug in a certain scenario. On top of that, just making sure the program has no bugs in general is something I plan on making sure gets done.
 
 Jessica 
 
@@ -47,7 +47,7 @@ Karan
 
 ## Teamwork Reflections:
 
-Mitchell
+Mitchell believes that we work well as a team when there is something to get done. When we had to do the video for the sponsor, we all got our parts done and sent in to Jessica who edited it very well. There was no pulling teeth or asking anyone twice. Communication was tough over Thanksgiving break, but we got all the important work done in due time.
 
 Jessica
 
