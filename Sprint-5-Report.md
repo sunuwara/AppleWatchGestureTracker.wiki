@@ -52,8 +52,7 @@ Jessica
 
 Overall, Aron thinks that the team does well working together. Due to having Thanksgiving break there was less communication this sprint and we kind of weren't on top of tracking everything but the team did well to come back from the break ready to work. Aron thinks that the teamwork was specially good with planning and assigning roles quickly to complete the video for the sponsor.
 
-Karan
-
+Karan believes that the team did decent progress for this sprint. Even though everyone was busy with other classwork and the thanksgiving holiday, the team did well completing the intended task for this sprint. So he is happy with the current progress of the team.
 ## Conclusion:
 
 Sprint 5
