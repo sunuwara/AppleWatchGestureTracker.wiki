@@ -4,7 +4,7 @@ Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 Mitchell's intended progress was to make the video for the sponsor during the sprint and try and work on small improvements to the code such as a counter for the coughs and sneezes. He also wanted to just make sure it was in good working condition since we are nearing the end of the project and it should be working as well as possible.
 
-Jessica
+Jessica intended to make some small cosmetic changes to the UI as well as editing together everyone's recordings to make a presentable sponsor video.  
 
 Aron's goal for this sprint was to fix the bug with Face Touch Machine Learning model, where there was an unknown reason for the the model not predicting face touch properly. It was also his goal to see if using machine learning to detect with cause more issues than benefits. Another feature Aron intended to work on was to implement storing simple user data into UserDefaults or workout data on HealthKit. Also, Aron had to work on preparing his part of the video required by the sponsor during this sprint.
 
@@ -15,7 +15,7 @@ Karan’s intended goal for this sprint was to research an alternative database.
 
 Mitchell was not able to make as much progress as he intended this sprint. With the holidays he was already a little bit behind in the amount of work and then he ran into a complication. Mitchell's roommate got Covid-19 and Mitchell was unable to go back to Allendale to grab his computer due to his roommate being quarantined, he was stuck at home. He had to spend a lot of time doing work that was able to be done from his phone such as research. He was able to make his part of the video for the sponsor but wasn't able to get his computer.
 
-Jessica
+Jessica was mostly on track this sprint. she spent a decent amount of time creating the sponsor video so it would look professional. Of course because of the holidays she did feel she was not as efficient as usual. 
 
 Aron is happy with the current progress of the project. Over this past sprint work done on the project was less than previous sprints due to other class work and Thanksgiving break. However, he believes that this project has been a good experience so far for the whole team. The project could have more and better features, but with a group of beginners learning about the entire WatchOS development as well as new frameworks and tools required more time than we initially expected. Also due to the nature of this project, just spending time exploring and testing different capabilities of the WatchOS to determine what works or doesn't work is a big part of the progress.
 
