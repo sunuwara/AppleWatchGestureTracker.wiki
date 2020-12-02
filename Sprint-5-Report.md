@@ -38,7 +38,7 @@ Jessica
 
 Aron's projected progress for end of project is to primarily work on documentation, reports, presentation and demo. He also intends on trying work a bit more to store user settings data and monthly face count. Since the semester is ending soon he likely won't have much time to work on any major features of the app.
 
-Karan’s projected progress for the next sprint is mostly working on the documentation, clean up the codes, prepare for the final presentation, and testing the application features to make sure it is bug-free. 
+Karan’s projected progress for the next sprint is mostly working on the documentation, clean up the codes, prepare for the final presentation, and testing the application features to make sure it is bug-free. He also intends to work on adding a feature if he gets enough time. Since it will be the last weeks of the semester and he expected to be busy.
 
 ## Burndown Chart Update:
 
