@@ -42,7 +42,7 @@ Karan’s projected progress for the next sprint is mostly working on the docume
 
 ## Burndown Chart Update:
 
-
+![sprint 5 burndown chart](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/burndown_sprint5.PNG)
 
 ## Teamwork Reflections:
 
