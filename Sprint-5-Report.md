@@ -8,7 +8,8 @@ Jessica
 
 Aron's goal for this sprint was to fix the bug with Face Touch Machine Learning model, where there was an unknown reason for the the model not predicting face touch properly. It was also his goal to see if using machine learning to detect with cause more issues than benefits. Another feature Aron intended to work on was to implement storing simple user data into UserDefaults or workout data on HealthKit. Also, Aron had to work on preparing his part of the video required by the sponsor during this sprint.
 
-Karan
+Karan’s intended goal for this sprint was to research an alternative database. Since we are not storing anything in the database, so we don’t want to use the database just to store the user’s home address. Karan also intended to test the application features since the last sprint he was not able to because he had an issue in the project build. He also planned to prepare and make a video for the sponsor.
+
 
 ## Progress Reflection:
 
