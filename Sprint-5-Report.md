@@ -57,4 +57,4 @@ Karan believes that the team did decent progress for this sprint. Even though ev
 
 ## Conclusion:
 
-Sprint 5
+Sprint 5 went well for the team. The sponsor video was made and edited to they could see what each team member did during the project. the team also enjoyed a very nice holiday. 
