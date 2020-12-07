@@ -1,0 +1,1 @@
+## TODO: Add link to completed [Sponsor Acceptance Form](https://docs.google.com/document/d/10MAL8tpSpVZ9SPGLARZcpL9-alfKRk1-4qjQcfbJX0w/edit?usp=sharing)
