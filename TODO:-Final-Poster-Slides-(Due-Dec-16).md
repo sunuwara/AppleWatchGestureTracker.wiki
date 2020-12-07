@@ -1,4 +1,6 @@
-## TODO: add link to final poster slide - link by Dec 11, complete by Dec 16
+## [Final Poster Slides](https://docs.google.com/presentation/d/13kRS6ZXHI4iHylyrQYhggmcQnc3k7O88It8njMfLjQE/edit?usp=sharing)
+
+## TODO: complete by Dec 16
 
 Your final presentation content should be an oral summary of the information that is included in your final report. 
 
