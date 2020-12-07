@@ -1,3 +1,5 @@
+## TODO: add link to final poster slide - link by Dec 11, complete by Dec 16
+
 Your final presentation content should be an oral summary of the information that is included in your final report. 
 
 After the lightning talks there will be a “poster” session. You will need to prepare a set of slides in anticipation of questions from visitors. During the final exam time, your team will be hosting its own Zoom meeting where you will be able to interact with visitors, answer questions, and demo your project (or in lieu of that a video demonstration). (See [example poster](https://drive.google.com/file/d/0B6YIADNjhPsxczF6U3ZmRWkxd0U/view) for the kinds of information you will put on your slides.)
