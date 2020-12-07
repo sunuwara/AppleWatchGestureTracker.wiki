@@ -1,0 +1,45 @@
+Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
+
+[Example Final Report](https://drive.google.com/file/d/0B6YIADNjhPsxc05GenE2SU9TNlk/view)
+
+## Abstract:
+
+A 200-300 word statement highlighting the functionality and major components of your system.
+
+## Introduction:
+
+A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
+
+## DecontaminAid:
+
+This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
+
+## Software Engineering Code of Ethics and Professional Practice:
+
+Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
+
+#### 1.01. Accept full responsibility for their own work.
+
+#### 1.06. Be fair and avoid deception in all statements, particularly public ones, concerning software or related documents, methods and tools.
+
+#### 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+
+#### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+#### 3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
+
+#### 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+
+#### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+#### 7.03. Credit fully the work of others and refrain from taking undue credit.
+
+#### 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+## Teamwork Reflections:
+
+Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
+
+## Conclusions:
+
+State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
