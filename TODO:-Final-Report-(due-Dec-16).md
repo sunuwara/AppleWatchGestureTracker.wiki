@@ -164,6 +164,8 @@ Our team had weekly meetings with our sponsor to demonstrate and seek guidance o
 
 #### Jessica
 
+Working with this team has been a great experience. Everyone was very open and communicative with each other. Weekly meetings with our sponsor helped us keep momentum and stay accountable. We often used discord instead of slack, because it allows for easy group video/sounds calls on mobile and desktop. While everyone had different schedules, the team was flexible enough to get things done. This teamwork made our capstone project painless to get through. 
+
 #### Aron
 
 Working with this team on this project was a very enlightening experience. We had planned out the project, but many times things didn’t go according to plan. However, each of us communicated what they learned about the issue and worked on getting around it. The weekly meetings with the sponsor provided us with experience on communicating with the client, professional meeting etiquette and also receiving guidance on handling issues. As a team we all faced our own issues but with good communication and teamwork we learned many new skills and tools and had fun with the experience.
