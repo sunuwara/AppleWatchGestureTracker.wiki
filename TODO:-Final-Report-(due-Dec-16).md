@@ -70,9 +70,22 @@ When the user installs the application for the first time, it will request the u
 
 Based on location tracking, we intended to have the application push notifications to remind the user to open the application. Using geo-fencing the user could choose certain places they want to be reminded or when they were near Covid-19 hotspots, such as home, work, stores, etc. Unfortunately, due to limitations of having an independent Apple Watch application without a companion app, this feature could not be implemented. 
 
-## TODO: Code Repository Organization
+## Code Repository Organization
 
-## TODO: Research
+Initially the code repository organization we had planned was the SCRUM project management organization with a master branch, six sprint branches and develop branch. Within the first sprint we modified this organization slightly and instead of separating our work in separate sprint branches for each sprint we could easily just tag the end of sprint commits with its sprint number. This seemed like a simpler method. 
+
+Throughout the project, we did have some issues with remote repository such as some files not getting pushed or the remote repository getting messy with unintended commit error messages within the code. However, we were able to handle these issues pretty easily
+
+#### Master
+The master branch held the most stable version after each sprint with all the sprint tags. Before any code was merged into this branch, it was reviewed and approved by Karan Tamang. He wasn’t able to test the code with unit testing, but he manually tested features each sprint.
+
+#### Develop
+This branch contained the currently developing version during the sprint. All local working branches were split from this branch. Each member tested their work before merging their work back to this branch, from this branch the sprint tags were set and merged to master.
+
+#### Sprint 1-6 tags
+We had tags for each sprint we completed. Each sprint tag was the latest stable commit at the end of that sprint. 
+
+## Research
 
 Our group knew from the start that we were charting into some unknown territory with this project. We were told that this project was going to be a lot of finding out what the apple watch was capable of so that us and P&G would learn something new. Research was a huge part of this project and took a lot of our time because there was a lot of unknown. We found it quite difficult to find a lot of information on this topic, as many people haven't dove into a similar category. We spent a lot of time reading official Apple documentation, trying to figure out each individual part as we went and we bettered ourselves in the process. Many computer science issues can be sought out online and typically you can find someone else online who ran into a similar issue. This was not the case for Decontaminaide. Understanding the documentation straight from Apple and just testing things over and over again is a skill that can be carried over to any project in the future. Although the vast amount of research seemed like a lot at times, we have all improved in it greatly.
 
