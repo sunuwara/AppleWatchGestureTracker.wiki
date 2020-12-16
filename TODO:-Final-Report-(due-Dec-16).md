@@ -12,37 +12,95 @@ To start using DecontaminAide, the user must open the application on the Apple W
 
 The entire flow of the application is shown below in Figure 1.
 
-
-## DecontaminAide:
+## TODO: DecontaminAide:
 
 This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
 
-## Software Engineering Code of Ethics and Professional Practice:
+### Frameworks
+
+### Face Touch Machine Learning Model
+
+### Sound Analysis Machine Learning Model
+
+When a face touch is detected, our application turns on the microphone and starts an ongoing stream of audio for a few seconds and runs it against a machine learning algorithm. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sounds to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately we were unable to display these statistics but it is something we could do in the future.  In Figure __ below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure __ shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
+
+
+### Location Tracking/Notifications
+
+## Code Repository Organization
+
+## Research
+
+## Areas of Technical Growth
+
+#### Mitchell
+
+Throughout this project, I grew a lot in the aspect of machine learning. Before this project, I had no experience with any type of machine learning and thought it was something that was extremely complex and difficult to implement. I have since gained the understanding of working with CreateML and CoreML and will be able to use that knowledge in future projects. Not only using the machine learning for detecting face touches but also sound was something I didn't even know I would be getting into. 
+
+Through reading a lot of official Apple documentation, I have learned more about the apple watch framework and how certain applications work on a watch. I also now understand how many restrictions Apple puts on developers for creating apple watch applications. I certainly did not realize that it was so limited. Venturing through this documentation was a great learning experience to get better at diving deep into official documentation, rather than what some other people have posted about it. 
+
+I have also improved my knowledge of Xcode and the swift programming language overall.
+
+#### Jessica
+
+#### Aron
+
+#### Karan
+
+## TODO: Software Engineering Code of Ethics and Professional Practice:
 
 Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 
 #### 1.01. Accept full responsibility for their own work.
 
+_We had clear guidelines on what needed to be done and by who throughout the whole project. Everyone knew what work they needed to complete and did the best they could. In the case that someone needed help was unable to get their part done, they informed the rest of the group._
+
 #### 1.06. Be fair and avoid deception in all statements, particularly public ones, concerning software or related documents, methods and tools.
+
+_Complete_
 
 #### 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
 
+_Complete_
+
 #### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+_Complete_
 
 #### 3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
 
+_Complete_
+
 #### 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+
+_Complete_
 
 #### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
+_Complete_
+
 #### 7.03. Credit fully the work of others and refrain from taking undue credit.
+
+_Complete_
 
 #### 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
 
-## Teamwork Reflections:
+_Complete_
+
+## TODO: Teamwork Reflections:
 
 Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
 
-## Conclusions:
+#### Mitchell
+
+Our team had weekly meetings with our sponsor to demonstrate and seek guidance on this project. These team meetings were crucial in keeping us on track and making sure we were implementing features that P&G was interested in seeing. Our team worked very well together by staying in constant communication with each other on Discord. If anyone had a question, we always went to Discord and either answered it on the spot or hopped in a quick call. This project really helped all of us develop teamwork skills on a large project. Being able to count on other team members was essential to making sure we were never overloaded with work to do, while also getting a lot done. Our capstone project was successful due to our communication efforts and organization we maintained throughout the project. 
+
+#### Jessica
+
+#### Aron
+
+#### Karan
+
+## TODO: Conclusions:
 
 State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
