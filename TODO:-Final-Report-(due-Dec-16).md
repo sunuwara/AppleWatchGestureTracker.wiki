@@ -4,11 +4,14 @@ Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
 ## Abstract:
 
-Our Apple Watch app, DecontaminAide is designed to assist the user in monitoring everyday actions that could increase their risk of getting Covid-19. Utilizing the features of the Apple watch, we designed a program to use machine learning to tell the user the number of times the user touches their face throughout the day. We also use multiple machine learning algorithms to stream audio and detect if the user is coughing or sneezing when their face is touched. On top of that, we use the users location to notify them when they are leaving their home to mask up, and use the app. The overall goal is to increase awareness of bad habits done everyday and reduce the risk of getting Covid-19.
+Our Apple Watch app, DecontaminAide is designed to assist the user in monitoring everyday actions that could increase their risk of getting Covid-19. Utilizing the features and capabilities of the Apple Watch, we designed a program to use machine learning model to tell the user the number of times the user touches their face throughout the day. We also use another machine learning model to stream audio and detect if the user is coughing or sneezing when their face is touched. On top of that, we use the users location to notify them when they are leaving their home to mask up, and use the app. The overall goal is to increase awareness of bad habits done everyday and reduce the risk of getting Covid-19.
 
 ## Introduction:
 
-A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
+To start using DecontaminAide, the user must open the application on the Apple Watch. This application has no iPhone companion app and runs standalone on the Apple Watch itself. Once the app is opened, the user must start a tracking session that will activate the motion sensors inside of the Apple Watch (Figure 2). The user can then go about their day as normal while wearing the watch. Throughout the day, the watch will be continuously running, passing data from the sensors to the machine learning model which is discussed in detail later on in the report. When a face touch is detected by the model, it adds a counter to the face touch counter and enables the microphone. We will note that no recordings will be taken and this setting can be turned off for privacy reasons if necessary. The microphone will start to listen for certain sounds and have it run against the sound analysis model which tries to determine if the sound is a cough, sneeze, scratching the head or just background noise. If any of those sounds are detected, the model will notify the application that the user may have just coughed or sneezed into their hand. Trying to bring awareness and limit these actions with their hands is ultimately what the goal of DecontaminAide is. 
+
+The entire flow of the application is shown below in Figure 1.
+
 
 ## DecontaminAide:
 
