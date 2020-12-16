@@ -1,7 +1,5 @@
 Prepared by: Jessica Ricksgers, Mitchell Piazza, Karan Tamang, Aron Sunuwar
 
-[Example Final Report](https://drive.google.com/file/d/0B6YIADNjhPsxc05GenE2SU9TNlk/view)
-
 ## Abstract:
 
 Our Apple Watch app, DecontaminAide is designed to assist the user in monitoring everyday actions that could increase their risk of getting Covid-19. Utilizing the features and capabilities of the Apple Watch, we designed a program to use machine learning model to tell the user the number of times the user touches their face throughout the day. We also use another machine learning model to stream audio and detect if the user is coughing or sneezing when their face is touched. On top of that, we use the users location to notify them when they are leaving their home to mask up, and use the app. The overall goal is to increase awareness of bad habits done everyday and reduce the risk of getting Covid-19.
@@ -93,7 +91,7 @@ We had tags for each sprint we completed. Each sprint tag was the latest stable 
 
 Our group knew from the start that we were charting into some unknown territory with this project. We were told that this project was going to be a lot of finding out what the apple watch was capable of so that us and P&G would learn something new. Research was a huge part of this project and took a lot of our time because there was a lot of unknown. We found it quite difficult to find a lot of information on this topic, as many people haven't dove into a similar category. We spent a lot of time reading official Apple documentation, trying to figure out each individual part as we went and we bettered ourselves in the process. Many computer science issues can be sought out online and typically you can find someone else online who ran into a similar issue. This was not the case for Decontaminaide. Understanding the documentation straight from Apple and just testing things over and over again is a skill that can be carried over to any project in the future. Although the vast amount of research seemed like a lot at times, we have all improved in it greatly.
 
-## TODO: Areas of Technical Growth
+## Areas of Technical Growth
 
 #### Mitchell
 
@@ -109,6 +107,10 @@ At the start of this project, I thought the hardest aspect would be adapting to 
 I am glad to have gotten professional zoom meeting experience. Learning how to navigate the digital world for work/education. 
 
 #### Aron
+
+Beginning this project, I had no experience with any Apple development and specially WatchOS development. I expected to learn Swift programming language and maybe some machine learning and that is exactly what I got. It was a good experience for me to learn working with Apple because I understand the aspects I like and I don’t like about this field and can make a more informed career decision. 
+
+Working with machine learning models however was a surprising experience. I had some knowledge about machine learning and had interest in this field prior to this project. I always expected machine learning was going to be lots of data collection, advanced mathematics and complex implementation. While the data collection was as expected, the method of collection and how easy it was to train a model and implement it into the app was a surprise. Apple makes working machine learning so easy any developer could spend only a little bit of time and be able to implement into their apps. However, to really make an app with machine learning professional and final end product would still require more time and work.
 
 #### Karan
 
