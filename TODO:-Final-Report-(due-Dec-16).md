@@ -60,11 +60,11 @@ Figure 3. Sound Training Dataset
 
 Figure 4. Model Accuracy Graph
 
-![Figure 3](https://cdn.discordapp.com/attachments/765020796417605642/788513259640193034/Screen_Shot_2020-12-15_at_4.10.07_PM.png)
+![Figure 4](https://cdn.discordapp.com/attachments/765020796417605642/788513259640193034/Screen_Shot_2020-12-15_at_4.10.07_PM.png)
 
 ### Location Tracking
 
-When the user installs the application for the first time, it will request the user to give permission to track the location. The user will have three options to chose from to the enable location services. The options are “Allow once”, “Allow while using the app” and “Don’t allow”. If the user chose to “Allow once” then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The home address is stored in the UserDefaults. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. When the user is more than 50 meters away from the home location, it means the user is leaving home. The program will use that information to remind users to wear a mask.
+When the user installs the application for the first time, it will request the user to give permission to track the location (figure 5). The user will have three options to chose from to enable location services. In figure 5 below, the options are “Allow once”, “Allow while using the app” and “Don’t allow”. If the user chose to “Allow once” then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The home address is stored in the UserDefaults. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. When the user is more than 50 meters away from the home location, it means the user is leaving home. The program will use that information to remind users to wear a mask.
 
 Figure 5. Location Request
 
