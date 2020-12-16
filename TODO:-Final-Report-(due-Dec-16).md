@@ -44,8 +44,8 @@ Through reading a lot of official Apple documentation, I have learned more about
 I have also improved my knowledge of Xcode and the Swift programming language overall.
 
 #### Jessica
-At the start of this project, I thought the hardest aspect would be adapting to the swift language and the IOS environment. I was wrong. 
-
+At the start of this project, I thought the hardest aspect would be adapting to the swift language and the IOS environment. I was wrong. While my education has prepared me for easily learning new programming languages, I was not prepared for the constant trajectory changes of a research project. I learned that things rarely go as planned and that learning to quickly adapt is crucial.
+ I am glad to have gotten professional zoom meeting experience. Learning how to navigate the digital world for work/education. 
 
 #### Aron
 
