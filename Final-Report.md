@@ -62,7 +62,7 @@ Figure 4. Model Accuracy Graph
 
 ### Location Tracking
 
-When the user installs the application for the first time, it will request the user to give permission to track the location. In figure 5 below, the user will have three options to chose from to enable location services. If the user chose to “Allow once” then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The home address is stored in the UserDefaults. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. When the user is more than 50 meters away from the home location, it means the user is leaving home. The program will use that information to remind users to wear a mask.
+When the user installs the application for the first time, it will request the user to give permission to track the location. In figure 5 below, the user will have three options to chose from to enable location services. If the user chose to “Allow once” then the user will be asked again the next time when using the application. After the user selects the given options, the program will take the user’s coordinates and save it as a home address. The home address is stored in the UserDefaults. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. When the user is more than 50 meters away from the home location, it means the user is leaving home. The program will use that information to remind users to wear a mask.
 
 Figure 5. Location Request
 
@@ -114,7 +114,7 @@ Working with machine learning models however was a surprising experience. I had 
 
 #### Karan
 
-Before this project, I had no prior experience in swift development. When I was selected for this project, I was nervous because I had no idea what to do. But while working on this project I started to learning swift development and using Apple development tools. I have learned more about the apple framework. Through reading a lot of apple documents, I was able to understand the framework features and able to implement them in the project. There were many outdated documents because apple keeps changing them. Also, there are limited features available in the apple watch than an iPhone, which made it harder for us to build a few features in the application. This made me read more available documents that are related to the feature that I was working on. It was a great learning experience while working on this application.
+Before this project, I had no prior experience in swift development. But while working on this project I started to learning swift development and using Apple development tools. I have learned more about apple frameworks. Through reading a lot of apple documents, I was able to understand the framework features and able to implement them in the project. There were many outdated documents because apple keeps changing them. Also, there are limited features available in the apple watch than an iPhone, which made it harder for us to build a few features in the application. This made me read more available documents that are related to the feature that I was working on. It was a great learning experience while working on this application.
 
 ## Software Engineering Code of Ethics and Professional Practice:
 
