@@ -12,13 +12,11 @@ To start using DecontaminAide, the user must open the application on the Apple W
 
 The entire flow of the application is shown below in Figure 1.
 
-## TODO: DecontaminAide:
-
-### Application Architecture
-
-Figure 1. Flow of Application Architecture
+Figure 1. Application Architecture
 
 ![Figure 1](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/architecture.png)
+
+## DecontaminAide:
 
 ### Frameworks
 
