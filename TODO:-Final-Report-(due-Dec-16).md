@@ -66,6 +66,8 @@ Based on location tracking, we intended to have the application push notificatio
 
 ## TODO: Research
 
+Our group knew from the start that we were charting into some unknown territory with this project. We were told that this project was going to be a lot of finding out what the apple watch was capable of so that us and P&G would learn something new. Research was a huge part of this project and took a lot of our time because there was a lot of unknown. We found it quite difficult to find a lot of information on this topic, as many people haven't dove into a similar category. We spent a lot of time reading official Apple documentation, trying to figure out each individual part as we went and we bettered ourselves in the process. Many computer science issues can be sought out online and typically you can find someone else online who ran into a similar issue. This was not the case for Decontaminaide. Understanding the documentation straight from Apple and just testing things over and over again is a skill that can be carried over to any project in the future. Although the vast amount of research seemed like a lot at times, we have all improved in it greatly.
+
 ## TODO: Areas of Technical Growth
 
 #### Mitchell
