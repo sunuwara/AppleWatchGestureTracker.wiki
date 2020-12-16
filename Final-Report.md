@@ -89,7 +89,7 @@ We had tags for each sprint we completed. Each sprint tag was the latest stable 
 
 ## Research
 
-Our group knew from the start that we were charting into some unknown territory with this project. We were told that this project was going to be a lot of finding out what the apple watch was capable of so that us and P&G would learn something new. Research was a huge part of this project and took a lot of our time because there was a lot of unknown. We found it quite difficult to find a lot of information on this topic, as many people haven't dove into a similar category. We spent a lot of time reading official Apple documentation, trying to figure out each individual part as we went and we bettered ourselves in the process. Many computer science issues can be sought out online and typically you can find someone else online who ran into a similar issue. This was not the case for Decontaminaide. Understanding the documentation straight from Apple and just testing things over and over again is a skill that can be carried over to any project in the future. Although the vast amount of research seemed like a lot at times, we have all improved in it greatly.
+Our group knew from the start that we were charting into some unknown territory with this project. We were told that this project was going to be a lot of finding out what the Apple Watch was capable of and what we could do with it so that each of us students and P&G would learn something new. Research was a huge part of this project and took a lot of our time because there was a lot of unknown aspects of the Apple development. We found it quite difficult to find a lot of information on this topic, as many people haven't dove into a similar category. We spent significant amount of time reading official Apple documentation, trying to figure out each individual part as we went and we bettered ourselves in the process. Many computer science issues can be sought out online and typically you can find someone else online who ran into a similar issue. This was not the case for DecontaminAide. Understanding the documentation straight from Apple and just testing things over and over again is a skill that can be carried over to any project in the future. Although the vast amount of research seemed like a lot at times, we have all improved in it greatly.
 
 ## Areas of Technical Growth
 
@@ -154,9 +154,7 @@ _Each of us had a set task that we specialized in and had the most knowledge of.
 
 _Being forced to read Apple documentation and understand everything at its core helped us create reliable and useful software in the given time frame._
 
-## TODO: Teamwork Reflections:
-
-Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
+## Teamwork Reflections:
 
 #### Mitchell
 
@@ -182,7 +180,7 @@ Throughout this semester, we knew that this project was finding out what the app
 
 Something that happened near the start of the project was the scope of our project being shifted a little bit off course. We had assumed that any application developed could be run in the background 24/7 with no restrictions. In hindsight, it seems obvious that Apple wouldn't allow everyone to create apps running all the time. We had to figure out a way to still use the gyroscope and accelerometer inside of the watch but without doing it all the time. Our solution was to create a workout-like app that had to be manually started. 
 
-The many different starting positions of a hand when it goes to the face presents a challenge with getting sufficient data to be able to still track when the hand goes to the face. We realized that we would need a lot more data and a lot more of a variety of data from real people to fully train the facetouch machine learning model. This was a problem we were okay with, considering we were only a team of four and would not be able to get this amount of data on our own. 
+The many different starting positions of a hand when it goes to the face presents a challenge with getting sufficient data to be able to still track when the hand goes to the face. We realized that we would need a lot more data and a lot more of a variety of data from real people to fully train the face touch machine learning model. This was a problem we were okay with, considering we were only a team of four and would not be able to get this amount of data on our own. 
 
 #### Future Work
 
@@ -190,4 +188,4 @@ We found out throughout this project that having a lot of data makes things much
 
 #### Keys to Success
 
-We as a team feel that the preliminary work done in this class helped prepare us a lot for the overall project. Doing the prospectus and feasibility study are two things that were crucial to the organization and success of our project. Another huge aspect that helped us out immensely was a weekly meeting with our sponsor. This kept us on taks and we always felt we had to produce something every week rather than every two weeks. In the end, that helped us achieve more during sprints since we sometimes felt we were on a week to week schedule. Our last key to success was constant communication between each and every group member. In our group, every single person was open and honest with each other and let everyone know where they stood with their parts of the project. Without every single one of us being this way, the team would fall apart and make things much more difficult. We are all thankful for the opportunity to work with the great people at P&G and especially with each other. 
+We as a team feel that the preliminary work done in this class helped prepare us a lot for the overall project. Doing the prospectus and feasibility study are two things that were crucial to the organization and success of our project. Another huge aspect that helped us out immensely was a weekly meeting with our sponsor. This kept us on tasks and we always felt we had to produce something every week rather than every two weeks. In the end, that helped us achieve more during sprints since we sometimes felt we were on a week to week schedule. Our last key to success was constant communication between each and every group member. In our group, every single person was open and honest with each other and let everyone know where they stood with their parts of the project. Without every single one of us being this way, the team would fall apart and make things much more difficult. We are all thankful for the opportunity to work with the great people at P&G and especially with each other. 
