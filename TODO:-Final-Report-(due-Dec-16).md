@@ -48,6 +48,7 @@ I have also improved my knowledge of Xcode and the Swift programming language ov
 #### Aron
 
 #### Karan
+Before this project, I had no prior experience in swift development. When I was selected for this project, I was nervous because I had no idea what to do. But while working on this project I started to learning swift development and using Apple development tools. I have learned more about the apple framework. Through reading a lot of apple documents, I was able to understand the framework features and able to implement them in the project. There were many outdated documents because apple keeps changing them. Also, there are limited features available in the apple watch than an iPhone, which made it harder for us to build a few features in the application. This made me read more available documents that are related to the feature that I was working on. It was a great learning experience while working on this application.
 
 ## TODO: Software Engineering Code of Ethics and Professional Practice:
 
