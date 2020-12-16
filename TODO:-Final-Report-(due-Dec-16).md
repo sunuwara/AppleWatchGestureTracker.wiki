@@ -166,6 +166,8 @@ Our team had weekly meetings with our sponsor to demonstrate and seek guidance o
 
 #### Aron
 
+Working with this team on this project was a very enlightening experience. We had planned out the project, but many times things didn’t go according to plan. However, each of us communicated what they learned about the issue and worked on getting around it. The weekly meetings with the sponsor provided us with experience on communicating with the client, professional meeting etiquette and also receiving guidance on handling issues. As a team we all faced our own issues but with good communication and teamwork we learned many new skills and tools and had fun with the experience.
+
 #### Karan
 
 We had a weekly meeting with our sponsor where all team members share their progress and what they are working on that week. We had to give updates on all the tasks that we planned to work on. If we had any issue, we used to share with the sponsor. This was a great experience for all of us because it is a similar experience to the real world where all team members give updates to their leaders. Our team uses discord to communicate with each other. There was not any communication issue on the team. We all responded on time and worked on the task that we took responsibility for. This team worked very well on completing the task on time.
