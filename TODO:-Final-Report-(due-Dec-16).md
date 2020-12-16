@@ -26,25 +26,25 @@ We used the WatchKit framework for the overarching work done on the watch. The W
 
 #### SwiftUI
 
-To create our user interface we used Apple's SwiftUI. SwiftUI is designed to build user interfaces for any Apple device in a more modern approach. We will use its tools and APIs to create our watch app.
+To create our user interface we used Apple's SwiftUI. SwiftUI is a fairly new method to build user interfaces for any Apple device in a more modern approach. We used its tools and APIs to create our watch app’s user interface.
 
 #### Core Motion Framework
 
-To get the motion data, we used the framework called Core Motion which is built into Swift. Core Motion reports motion and environment related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We used the Core Motion framework to get the motion data for our app and be able to run it against our machine learning models.
+To get the motion data, we used the framework called Core Motion which is built into the Swift programming language. Core Motion reports motion and environment related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We used the Core Motion framework to get the motion data for our app and be able to run it against our machine learning models.
 
 #### Core Location Framework
 
-Core location was used to grab the home address of the user and store it locally on the device. Using this information, we were able to send notifications reminding the user to wear a mask or start using our app. 
+Core Location was used to grab the home address of the user and store it locally on the device. Using this information, we were able to send notifications reminding the user to wear a mask or start using our app. 
 
 #### CoreML/CreateML
 
-CreateML is the tool that Apple provides that is what we create the machine learning models with. We used 2 separate CreateML models in the project and were essential in our journey through detecting sound and facetouch. CoreML is the framework that implements the model created. We used CoreML to implement the model into the code seamlessly.
+CreateML is a developer tool that Apple provides to create machine learning models in a very easy and simple way. We used 2 separate CreateML models in the project, which were essential in our journey through detecting face touch and sound. CoreML is the framework that implements the machine learning model created.
 
 ### Face Touch Machine Learning Model
 
 After starting the app, the user can navigate to the page to start the tracking session. Here we simply have displayed the count of face touches to the user, however internally the app starts collecting device sensor data. The data is then sent to the Activity Classifier machine learning model and then the prediction output is determined by the model. The algorithm we have for the face touch detection requires getting a face touch detection probability of at least 99.9% to ensure that the app won’t detect more face touch than necessary. Also after the model detects a face touch, it takes a few seconds for the probability to settle down to less than 99% so the algorithm also considers this takes a look at recent detection flag to allow the probability to settle.
 
-The specific data that is retrieved from the sensors are device gravity, user acceleration, rotation rate and the attitude. Each of these have their respective x, y, z, pitch, roll, yaw for attitude, datasets, so we have 12 series of datasets that the machine learning model is making its prediction with. The model will take in these sensor datasets in a window of about 3 seconds. This means that when collecting data samples to train the model we had to collect them in 3 second intervals. To train the model we collected 10 face touch sitting, 10 face touch standing, 10 no face touch sitting, and 10 no face touch standing for a total of 40 data samples. As you can see below this results in 2 classes, face touch and no face touch, and we also split the data set into 80% training and 20% testing.
+The specific data that is retrieved from the sensors are device gravity, user acceleration, rotation rate and the attitude. Each of these have their respective x, y, z, pitch, roll, yaw for attitude, datasets, so we have 12 series of datasets that the machine learning model is making its prediction with. The model will take in these sensor datasets in a window of about 3 seconds. This means that when collecting data samples to train the model we had to collect them in 3 second intervals. To train the model we collected 10 face touch sitting, 10 face touch standing, 10 no face touch sitting, and 10 no face touch standing for a total of 40 data samples. As you can see below in Figure 2, this results in 2 classes, face touch and no face touch, and we also split the data set into 80% training and 20% testing.
 
 Figure 2. Face touch Activity Classifier Training Dataset
 
@@ -52,7 +52,7 @@ Figure 2. Face touch Activity Classifier Training Dataset
 
 ### Sound Analysis Machine Learning Model
 
-When a face touch is detected, the application turns on the microphone and starts collecting an ongoing stream of audio for a few seconds. The audio is then run against a Sound Analysis machine learning model. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sound samples to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately, we were unable to display these statistics but it is something that could be implemented in the future. In Figure 2 below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure 3 shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
+When a face touch is detected, the application turns on the microphone and starts collecting an ongoing stream of audio for a few seconds. The audio is then run against a Sound Analysis machine learning model. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sound samples to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately, we were unable to display these statistics but it is something that could be implemented in the future. In Figure 3 below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure 4 shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
 
 Figure 3. Sound Training Dataset
 
