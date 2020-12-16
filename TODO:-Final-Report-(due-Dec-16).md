@@ -64,11 +64,11 @@ Figure 4. Model Accuracy Graph
 
 ### Location Tracking
 
-When the user installs the application for the first time, it will request the user to give permission to track the location. The user will have three options to chose from. They are allowed once, allow while using the app, and don’t allow. If the user chose to allow once then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The program will store the coordinates in the user default. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. If the user is more than 50 meters away from the home location then it means the user is leaving home. The program will use that information to remind users to wear a mask. 
+When the user installs the application for the first time, it will request the user to give permission to track the location. The user will have three options to chose from to the enable location services. The options are “Allow once”, “Allow while using the app” and “Don’t allow”. If the user chose to “Allow once” then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The home address is stored in the UserDefaults. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. When the user is more than 50 meters away from the home location, it means the user is leaving home. The program will use that information to remind users to wear a mask.
 
 ### Notifications
 
-Based on location tracking, we intended to have the application push notifications to remind the user to open the application. Using geo-fencing the user could choose certain places they want to be reminded, such as home, work, stores, etc...  Unfortunately, due to limitations of having an apple watch application without a companion app, this could not be implemented. 
+Based on location tracking, we intended to have the application push notifications to remind the user to open the application. Using geo-fencing the user could choose certain places they want to be reminded or when they were near Covid-19 hotspots, such as home, work, stores, etc. Unfortunately, due to limitations of having an independent Apple Watch application without a companion app, this feature could not be implemented. 
 
 ## TODO: Code Repository Organization
 
