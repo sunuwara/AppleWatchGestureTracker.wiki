@@ -22,16 +22,15 @@ This section will contain the bulk of your report. The body of the report should
 
 ### Sound Analysis Machine Learning Model
 
-When a face touch is detected, our application turns on the microphone and starts an ongoing stream of audio for a few seconds and runs it against a machine learning algorithm. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sounds to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately we were unable to display these statistics but it is something we could do in the future.  In Figure __ below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure __ shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
-
+When a face touch is detected, the application turns on the microphone and starts collecting an ongoing stream of audio for a few seconds. The audio is then run against a Sound Analysis machine learning model. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sound samples to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately, we were unable to display these statistics but it is something that could be implemented in the future. In Figure __ below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure __ shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
 
 ### Location Tracking/Notifications
 
-## Code Repository Organization
+## TODO: Code Repository Organization
 
-## Research
+## TODO: Research
 
-## Areas of Technical Growth
+## TODO: Areas of Technical Growth
 
 #### Mitchell
 
@@ -39,7 +38,7 @@ Throughout this project, I grew a lot in the aspect of machine learning. Before 
 
 Through reading a lot of official Apple documentation, I have learned more about the apple watch framework and how certain applications work on a watch. I also now understand how many restrictions Apple puts on developers for creating apple watch applications. I certainly did not realize that it was so limited. Venturing through this documentation was a great learning experience to get better at diving deep into official documentation, rather than what some other people have posted about it. 
 
-I have also improved my knowledge of Xcode and the swift programming language overall.
+I have also improved my knowledge of Xcode and the Swift programming language overall.
 
 #### Jessica
 
