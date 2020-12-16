@@ -14,9 +14,27 @@ The entire flow of the application is shown below in Figure 1.
 
 ## TODO: DecontaminAide:
 
-This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth.
-
 ### Frameworks
+
+#### WatchKit Framework
+
+We used the WatchKit framework for the overarching work done on the watch. The WatchKit framework allowed us to access device-specific information about the Apple Watch running our app, register remote notifications, and save local data such as the home address of the user. The WatchKit framework is essential for any Apple Watch application.
+
+#### SwiftUI
+
+To create our user interface we used Apple's SwiftUI. SwiftUI is designed to build user interfaces for any Apple device in a more modern approach. We will use its tools and APIs to create our watch app.
+
+#### Core Motion Framework
+
+To get the motion data, we used the framework called Core Motion which is built into Swift. Core Motion reports motion and environment related data using onboard hardware such as accelerometers, gyroscopes, pedometer, magnetometer and barometer. We used the Core Motion framework to get the motion data for our app and be able to run it against our machine learning models.
+
+#### Core Location Framework
+
+Core location was used to grab the home address of the user and store it locally on the device. Using this information, we were able to send notifications reminding the user to wear a mask or start using our app. 
+
+#### CoreML/CreateML
+
+CreateML is the tool that Apple provides that is what we create the machine learning models with. We used 2 separate CreateML models in the project and were essential in our journey through detecting sound and facetouch. CoreML is the framework that implements the model created. We used CoreML to implement the model into the code seamlessly.
 
 ### Face Touch Machine Learning Model
 
@@ -25,9 +43,11 @@ This section will contain the bulk of your report. The body of the report should
 When a face touch is detected, the application turns on the microphone and starts collecting an ongoing stream of audio for a few seconds. The audio is then run against a Sound Analysis machine learning model. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sound samples to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately, we were unable to display these statistics but it is something that could be implemented in the future. In Figure __ below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure __ shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
 
 ### Location Tracking
+
 When the user installs the application for the first time, it will request the user to give permission to track the location. The user will have three options to chose from. They are allowed once, allow while using the app, and don’t allow. If the user chose to allow once then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The program will store the coordinates in the user default. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. If the user is more than 50 meters away from the home location then it means the user is leaving home. The program will use that information to remind users to wear a mask. 
 
 ### Notifications
+
 Based on location tracking, we intended to have the application push notifications to remind the user to open the application. Using geo-fencing the user could choose certain places they want to be reminded, such as home, work, stores, etc...  Unfortunately, due to limitations of having an apple watch application without a companion app, this could not be implemented. 
 
 ## TODO: Code Repository Organization
@@ -45,12 +65,14 @@ Through reading a lot of official Apple documentation, I have learned more about
 I have also improved my knowledge of Xcode and the Swift programming language overall.
 
 #### Jessica
+
 At the start of this project, I thought the hardest aspect would be adapting to the swift language and the IOS environment. I was wrong. While my education has prepared me for easily learning new programming languages, I was not prepared for the constant trajectory changes of a research project. I learned that things rarely go as planned and that learning to quickly adapt is crucial.
- I am glad to have gotten professional zoom meeting experience. Learning how to navigate the digital world for work/education. 
+I am glad to have gotten professional zoom meeting experience. Learning how to navigate the digital world for work/education. 
 
 #### Aron
 
 #### Karan
+
 Before this project, I had no prior experience in swift development. When I was selected for this project, I was nervous because I had no idea what to do. But while working on this project I started to learning swift development and using Apple development tools. I have learned more about the apple framework. Through reading a lot of apple documents, I was able to understand the framework features and able to implement them in the project. There were many outdated documents because apple keeps changing them. Also, there are limited features available in the apple watch than an iPhone, which made it harder for us to build a few features in the application. This made me read more available documents that are related to the feature that I was working on. It was a great learning experience while working on this application.
 
 ## TODO: Software Engineering Code of Ethics and Professional Practice:
@@ -63,35 +85,35 @@ _We had clear guidelines on what needed to be done and by who throughout the who
 
 #### 1.06. Be fair and avoid deception in all statements, particularly public ones, concerning software or related documents, methods and tools.
 
-_Complete_
+_We were honest about our progress and had to understand our limitations with certain aspects. We learned as we went and if there was something we didn't understand, we made it clear and did not lie._
 
 #### 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
 
-_Complete_
+_We only shared our work with team members and our contact at P&G._
 
 #### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
-_Complete_
+_As a group, we made sure no one was overworked or had too much on their plate. Everyone's weekly goals were attainable and if something was too much, that individual spoke up._
 
 #### 3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
 
-_Complete_
+_We always made sure we were under the scope of our sponsor and that everything was well documented to the handoff is seamless._
 
 #### 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 
-_Complete_
+_Our group as a whole was very open with issues with schedules or if someone was going to be too busy to finish anything._
 
 #### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
-_Complete_
+_Testing was something that we tried to do as often as possible being that a lot of our project was venturing into the unknown. We had to do a lot of review of the documentation from Apple which helped us understand how to efficiently test._
 
 #### 7.03. Credit fully the work of others and refrain from taking undue credit.
 
-_Complete_
+_Each of us had a set task that we specialized in and had the most knowledge of. Each of us are proud of the work we did and would never take credit for something that we did not do._
 
 #### 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
 
-_Complete_
+_Being forced to read Apple documentation and understand everything at its core helped us create reliable and useful software in the given time frame._
 
 ## TODO: Teamwork Reflections:
 
