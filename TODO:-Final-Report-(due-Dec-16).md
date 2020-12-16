@@ -28,6 +28,7 @@ When a face touch is detected, the application turns on the microphone and start
 When the user installs the application for the first time, it will request the user to give permission to track the location. The user will have three options to chose from. They are allowed once, allow while using the app, and don’t allow. If the user chose to allow once then the user will be asked again the next time when using the application. After the user selects the option, the program will take the user’s coordinates and save it as a home address. The program will store the coordinates in the user default. The program will keep tracking the user’s location as well as calculating the distance between the user’s current location and saved location while running the application. If the user is more than 50 meters away from the home location then it means the user is leaving home. The program will use that information to remind users to wear a mask. 
 
 ### Notifications
+Based on location tracking, we intended to have the application push notifications to remind the user to open the application. Using geo-fencing the user could choose certain places they want to be reminded, such as home, work, stores, etc...  Unfortunately, due to limitations of having an apple watch application without a companion app, this could not be implemented. 
 
 ## TODO: Code Repository Organization
 
