@@ -17,6 +17,7 @@ The entire flow of the application is shown below in Figure 1.
 ### Application Architecture
 
 Figure 1. Flow of Application Architecture
+
 ![Figure 1](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/architecture.png)
 
 ### Frameworks
@@ -48,6 +49,7 @@ After starting the app, the user can navigate to the page to start the tracking 
 The specific data that is retrieved from the sensors are device gravity, user acceleration, rotation rate and the attitude. Each of these have their respective x, y, z, pitch, roll, yaw for attitude, datasets, so we have 12 series of datasets that the machine learning model is making its prediction with. The model will take in these sensor datasets in a window of about 3 seconds. This means that when collecting data samples to train the model we had to collect them in 3 second intervals. To train the model we collected 10 face touch sitting, 10 face touch standing, 10 no face touch sitting, and 10 no face touch standing for a total of 40 data samples. As you can see below this results in 2 classes, face touch and no face touch, and we also split the data set into 80% training and 20% testing.
 
 Figure 2. Face touch Activity Classifier Training Dataset
+
 ![Figure 2](https://github.com/sunuwara/AppleWatchGestureTracker/blob/develop/Images/facetouchtraining.png)
 
 ### Sound Analysis Machine Learning Model
@@ -55,9 +57,11 @@ Figure 2. Face touch Activity Classifier Training Dataset
 When a face touch is detected, the application turns on the microphone and starts collecting an ongoing stream of audio for a few seconds. The audio is then run against a Sound Analysis machine learning model. The goal of this is to attempt to detect if the user is forming bad habits such as coughing/sneezing into their hands, biting nails, etc.. By using CreateML, we created a model that used over 50 sound samples to train and analyze sound patterns of coughs and sneezes. The model returns a value of how confident it is that it has detected the sound correctly. If the confidence level is above a certain threshold, it is counted as a cough and will add one to the cough counter inside the code. Unfortunately, we were unable to display these statistics but it is something that could be implemented in the future. In Figure 2 below, you can see there are 51 items separated into 4 different classes. The classes were coughing, sneezing, scratching, and background. Background is a combination of noise ranging from a busy street corner, to small coffee shop ambience. Figure 3 shows the training accuracy that the model felt it had when trying to distinguish between the different sounds.
 
 Figure 3. Sound Training Dataset
-![Image](https://cdn.discordapp.com/attachments/765020796417605642/788512952805228614/Screen_Shot_2020-12-15_at_4.08.04_PM.png)
+
+![Figure 3](https://cdn.discordapp.com/attachments/765020796417605642/788512952805228614/Screen_Shot_2020-12-15_at_4.08.04_PM.png)
 
 Figure 4. Model Accuracy Graph
+
 ![Figure 3](https://cdn.discordapp.com/attachments/765020796417605642/788513259640193034/Screen_Shot_2020-12-15_at_4.10.07_PM.png)
 
 ### Location Tracking
