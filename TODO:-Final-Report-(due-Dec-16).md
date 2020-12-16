@@ -44,6 +44,8 @@ Through reading a lot of official Apple documentation, I have learned more about
 I have also improved my knowledge of Xcode and the Swift programming language overall.
 
 #### Jessica
+At the start of this project, I thought the hardest aspect would be adapting to the swift language and the IOS environment. I was wrong. 
+
 
 #### Aron
 
