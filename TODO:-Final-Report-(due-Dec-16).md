@@ -103,6 +103,7 @@ Our team had weekly meetings with our sponsor to demonstrate and seek guidance o
 #### Aron
 
 #### Karan
+We had a weekly meeting with our sponsor where all team members share their progress and what they are working on that week. We had to give updates on all the tasks that we planned to work on. If we had any issue, we used to share with the sponsor. This was a great experience for all of us because it is a similar experience to the real world where all team members give updates to their leaders. Our team uses discord to communicate with each other. There was not any communication issue on the team. We all responded on time and worked on the task that we took responsibility for. This team worked very well on completing the task on time.
 
 ## TODO: Conclusions:
 
