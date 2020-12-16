@@ -75,9 +75,7 @@ I am glad to have gotten professional zoom meeting experience. Learning how to n
 
 Before this project, I had no prior experience in swift development. When I was selected for this project, I was nervous because I had no idea what to do. But while working on this project I started to learning swift development and using Apple development tools. I have learned more about the apple framework. Through reading a lot of apple documents, I was able to understand the framework features and able to implement them in the project. There were many outdated documents because apple keeps changing them. Also, there are limited features available in the apple watch than an iPhone, which made it harder for us to build a few features in the application. This made me read more available documents that are related to the feature that I was working on. It was a great learning experience while working on this application.
 
-## TODO: Software Engineering Code of Ethics and Professional Practice:
-
-Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
+## Software Engineering Code of Ethics and Professional Practice:
 
 #### 1.01. Accept full responsibility for their own work.
 
@@ -128,8 +126,23 @@ Our team had weekly meetings with our sponsor to demonstrate and seek guidance o
 #### Aron
 
 #### Karan
+
 We had a weekly meeting with our sponsor where all team members share their progress and what they are working on that week. We had to give updates on all the tasks that we planned to work on. If we had any issue, we used to share with the sponsor. This was a great experience for all of us because it is a similar experience to the real world where all team members give updates to their leaders. Our team uses discord to communicate with each other. There was not any communication issue on the team. We all responded on time and worked on the task that we took responsibility for. This team worked very well on completing the task on time.
 
-## TODO: Conclusions:
+## Conclusions:
 
-State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
+Throughout this semester, we knew that this project was finding out what the apple watch was even capable of doing. We never let our many roadblocks get in our way and we kept pushing through. Utilizing Core Motion and CoreML we developed an application that was solving a problem that quite frankly we didn't know needed to be solved. This project was dipping all of our toes into something new and we came out of it learning a lot.
+
+#### Major Challenges Encountered
+
+Something that happened near the start of the project was the scope of our project being shifted a little bit off course. We had assumed that any application developed could be run in the background 24/7 with no restrictions. In hindsight, it seems obvious that Apple wouldn't allow everyone to create apps running all the time. We had to figure out a way to still use the gyroscope and accelerometer inside of the watch but without doing it all the time. Our solution was to create a workout-like app that had to be manually started. 
+
+The many different starting positions of a hand when it goes to the face presents a challenge with getting sufficient data to be able to still track when the hand goes to the face. We realized that we would need a lot more data and a lot more of a variety of data from real people to fully train the facetouch machine learning model. This was a problem we were okay with, considering we were only a team of four and would not be able to get this amount of data on our own. 
+
+#### Future Work
+
+We found out throughout this project that having a lot of data makes things much easier. With P&G taking over this project, they have the resources and capabilities to gather a lot of data from people with apple watches. Another thing that could be implemented would be an advanced breakdown with charts explaining some of the actions they made over the past days/weeks. Finally, a companion app on the iPhone would be something that could help the overall efficiency of the calculations in the machine learning model, as well as being able to add a couple features that just aren't available on the apple watch.
+
+#### Keys to Success
+
+We as a team feel that the preliminary work done in this class helped prepare us a lot for the overall project. Doing the prospectus and feasibility study are two things that were crucial to the organization and success of our project. Another huge aspect that helped us out immensely was a weekly meeting with our sponsor. This kept us on taks and we always felt we had to produce something every week rather than every two weeks. In the end, that helped us achieve more during sprints since we sometimes felt we were on a week to week schedule. Our last key to success was constant communication between each and every group member. In our group, every single person was open and honest with each other and let everyone know where they stood with their parts of the project. Without every single one of us being this way, the team would fall apart and make things much more difficult. We are all thankful for the opportunity to work with the great people at P&G and especially with each other. 
